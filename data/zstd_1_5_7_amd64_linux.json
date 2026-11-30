@@ -1,0 +1,1777 @@
+{
+  "format_version": 1,
+  "library": "zstd",
+  "version": "1.5.7",
+  "arch": "amd64",
+  "platform": "linux",
+  "compiler": "unknown",
+  "compiled_flags": "",
+  "source_url": null,
+  "binary_sha256": "7c9c9e706abb540e5479e4a3d07cc987467f6b1e1f7cd9beb1a3948ac82e5df0",
+  "generated_at": "2026-11-30T11:02:42Z",
+  "generated_by": "vamp-gen-sigs",
+  "signatures": [
+    {
+      "name": "zstd.ZSTD_createThreadPool",
+      "bytes": "f30f1efa55c5f96f050000000031f6488b05000000004889e54883ec204889442410c5fa7f0424e800000000c9c3",
+      "mask": "ffffffffffffffffff00000000ffffffffff00000000ffffffffffffffffffffffffffffffffffff00000000ffff",
+      "func_size": 46,
+      "first_block_size": 46,
+      "reloc_count": 1,
+      "masked_ratio": 0.2609,
+      "confidence": "medium"
+    },
+    {
+      "name": "zstd.ZSTD_freeThreadPool",
+      "bytes": "f30f1efa4800000000e9000000006690c3",
+      "mask": "ffffffffff00000000ff00000000ffffff",
+      "func_size": 17,
+      "first_block_size": 17,
+      "reloc_count": 1,
+      "masked_ratio": 0.4706,
+      "confidence": "medium"
+    },
+    {
+      "name": "zstd.ZSTD_versionNumber",
+      "bytes": "f30f1efab80b290000c3",
+      "mask": "ffffffffffffffffffff",
+      "func_size": 10,
+      "first_block_size": 10,
+      "reloc_count": 0,
+      "masked_ratio": 0.0,
+      "confidence": "medium"
+    },
+    {
+      "name": "zstd.ZSTD_versionString",
+      "bytes": "f30f1efa488d0500000000c3",
+      "mask": "ffffffffffffff00000000ff",
+      "func_size": 12,
+      "first_block_size": 12,
+      "reloc_count": 0,
+      "masked_ratio": 0.3333,
+      "confidence": "medium"
+    },
+    {
+      "name": "zstd.ZSTD_isError",
+      "bytes": "f30f1efa31c04883ff880f97c0c3",
+      "mask": "ffffffffffffffffffffffffffff",
+      "func_size": 14,
+      "first_block_size": 14,
+      "reloc_count": 0,
+      "masked_ratio": 0.0,
+      "confidence": "medium"
+    },
+    {
+      "name": "zstd.ZSTD_getErrorName",
+      "bytes": "f30f1efa4889f8f7df4883f888b8000000000f46f8e900000000",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffff00000000",
+      "func_size": 26,
+      "first_block_size": 26,
+      "reloc_count": 0,
+      "masked_ratio": 0.1538,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_getErrorCode",
+      "bytes": "f30f1efa89f831d2f7d84883ff880f46c2c3",
+      "mask": "ffffffffffffffffffffffffffffffffffff",
+      "func_size": 18,
+      "first_block_size": 18,
+      "reloc_count": 0,
+      "masked_ratio": 0.0,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_getErrorString",
+      "bytes": "f30f1efae900000000",
+      "mask": "ffffffffff00000000",
+      "func_size": 9,
+      "first_block_size": 9,
+      "reloc_count": 0,
+      "masked_ratio": 0.4444,
+      "confidence": "medium"
+    },
+    {
+      "name": "zstd.ZSTD_compressBound",
+      "bytes": "f30f1efa48bafffe00ff00ff00ff48c7c0b8ffffff48000000004889f8ba0000020048c1e8084829fa4801f848c1ea0b4801c24881ffffff0100480f46c248c7c2b8ffffff4885c0480f44c2c3",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "func_size": 77,
+      "first_block_size": 77,
+      "reloc_count": 0,
+      "masked_ratio": 0.0519,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_initStaticCCtx",
+      "bytes": "f30f1efa4881fea81400000f86000000004889f84989f883e0070f85000000004989f1488d97a8140000488d34374839d60f82000000004885ff0f840000000048c70700000000488d7f084c89c14989f248c78798140000000000004883e7f84983e2c04829f981c1a8140000c1e903f348ab4d8990e80200004d8990f00200004929d24d8980c00200004989b0c8020000498990d0020000498990d8020000498990e002000041c78004030000010000004d8988a00300004981fad74e00000f860000000055498d88a82a00004889e5534839ce0f8200000000c4e1f96ec9498d80a8400000498988e0020000c5f16cc1c4e1f96ed0498990980c0000c4c1",
+      "mask": "ffffffffffffffffffffffffff00000000ffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffff00000000ffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "func_size": 462,
+      "first_block_size": 256,
+      "reloc_count": 3,
+      "masked_ratio": 0.0938,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_freeCCtxParams",
+      "bytes": "f30f1efa480000000055488b87b00000004889e54800000000488b97b80000004889fe4889d7ffd031c05dc30f1f400031c0c30f1f440000e8000000000000",
+      "mask": "ffffffffff00000000ffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff000000000000",
+      "func_size": 63,
+      "first_block_size": 63,
+      "reloc_count": 1,
+      "masked_ratio": 0.2222,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_CCtxParams_init",
+      "bytes": "f30f1efa4889fa480000000048c70700000000488d7f084889d131c048c787d0000000000000004883e7f84829f981c1e0000000c1e903f348ab89722cc7422001000000c30f1f0048c7c0ffffffffc3",
+      "mask": "ffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "func_size": 80,
+      "first_block_size": 80,
+      "reloc_count": 0,
+      "masked_ratio": 0.05,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_createCCtxParams",
+      "bytes": "f30f1efa55bee0000000bf010000004889e54883ec10e8000000004889c24800000000be030000004889c7488945f8e800000000488b55f8c5f9efc048c782b800000000000000c5fa7f82a8000000c94889d0c3",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffff00000000ffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "func_size": 84,
+      "first_block_size": 84,
+      "reloc_count": 1,
+      "masked_ratio": 0.1429,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_CCtxParams_reset",
+      "bytes": "f30f1efabe03000000e900000000",
+      "mask": "ffffffffffffffffffff00000000",
+      "func_size": 14,
+      "first_block_size": 14,
+      "reloc_count": 0,
+      "masked_ratio": 0.2857,
+      "confidence": "medium"
+    },
+    {
+      "name": "zstd.ZSTD_CCtxParams_getParameter",
+      "bytes": "f30f1efa81fe910100000f8400000000000081fef9030000000081fee7030000000081eee80300008300000000488d0d00000000486304b14801c83effe0669081feca0000000f870000000083fe630f860000000083ee648300000000488d0d00000000486304b14801c83effe0669048c7c0d8ffffffc30f1f84000000000081fe92010000000081fef401000000008b475c890231c0c30f1f8400000000008b475800000000660f1f8400000000008b87c400000000000000660f1f440000488b8798000000000000000f1f4400008b87d800000000000000660f1f4400008b879000000000000000660f1f4400008b477c00000000660f1f840000000000",
+      "mask": "ffffffffffffffffffffffff000000000000ffffffff00000000ffffffff00000000ffffffffffffff00000000ffffff00000000ffffffffffffffffffffffffffffffffffffffff00000000ffffffffff00000000ffffffff00000000ffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffff00000000ffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffff00000000ffffffffffffffffffffff00000000ffffffffffffffffffffffff00000000ffffffffffffffffff00000000ffffffffffffffffff",
+      "func_size": 683,
+      "first_block_size": 256,
+      "reloc_count": 8,
+      "masked_ratio": 0.2734,
+      "confidence": "medium"
+    },
+    {
+      "name": "zstd.ZSTD_CCtx_getParameter",
+      "bytes": "f30f1efa4883c710e900000000",
+      "mask": "ffffffffffffffffff00000000",
+      "func_size": 13,
+      "first_block_size": 13,
+      "reloc_count": 0,
+      "masked_ratio": 0.3077,
+      "confidence": "medium"
+    },
+    {
+      "name": "zstd.ZSTD_CCtx_setParametersUsingCCtxParams",
+      "bytes": "f30f1efa8b97380e000048c7c0c4ffffff000000004883bf900e0000000000c5fe6f0631c0c5fe7f4710c5fe6f4620c5fe7f4730c5fe6f4640c5fe7f4750c5fe6f4660c5fe7f4770c5fe6f8680000000c5fe7f8790000000c5fe6f86a0000000c5fe7f87b0000000c5fe6f86c0000000c5fe7f87d0000000c5f877c3",
+      "mask": "ffffffffffffffffffffffffffffffffff00000000ffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "func_size": 124,
+      "first_block_size": 124,
+      "reloc_count": 1,
+      "masked_ratio": 0.0645,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_CCtx_setPledgedSrcSize",
+      "bytes": "f30f1efa8b97380e000048c7c0c4ffffff000000004883c60131c04889b710030000c3",
+      "mask": "ffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffff",
+      "func_size": 35,
+      "first_block_size": 35,
+      "reloc_count": 0,
+      "masked_ratio": 0.1143,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_CCtx_refThreadPool",
+      "bytes": "f30f1efa8b97380e000048c7c0c4ffffff000000004889b79803000031c0c3",
+      "mask": "ffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffff",
+      "func_size": 31,
+      "first_block_size": 31,
+      "reloc_count": 0,
+      "masked_ratio": 0.129,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_CCtx_reset",
+      "bytes": "f30f1efa8d46fe83e6fd8300000000c787380e00000000000048c7871003000000000000830000000031c0c30f1f400083000000008b87380e00000000000048c7c0c4ffffffc3660f1f840000000000554889fa4889e54883ec10488bb7680e00004800000000488b878803000048000000004889542408488bbf90030000ffd0488b542408488bba880e00004889542408e800000000488b542408c5f9efc048c782880e000000000000488d7a1048c782a80e00000000000048c782900e000000000000c5fe7f82680e0000c5f9efc0c5fa7f82980e0000c5f877c9e900000000660f1f44000048897c24084889f7e800000000488b5400000000",
+      "mask": "ffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffff00000000ffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffff00000000ffffff00000000",
+      "func_size": 252,
+      "first_block_size": 252,
+      "reloc_count": 5,
+      "masked_ratio": 0.1587,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_createCCtx_advanced",
+      "bytes": "f30f1efa554889e5534883ec18c5fa6f4510c4e1f97ec0c4e3f916c2014885c00f94c14885d20f94c238d10f8500000000488b5d20c5f97f45e04885c00f8400000000bea81400004889dfffd0c5f96f45e04989c04d00000000498d78084c89c131c049c7000000000049c780a0140000000000004883e7f84829f981c1a8140000c1e903f348ab49899890030000c4c17a7f80800300000fa231c98300000000418948084c89c7be020000004c8945e0e8000000004c8b45e0488b5df8c94c89c0c30f1f4400004531c0488b5df8c94c89c0c30f1f4000bfa8140000e800000000c5f96f45e04989c0e90000000090b8070000000fa2f7d331000000000100",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffff00000000ffffffffffffffffffffff00000000ffff",
+      "func_size": 262,
+      "first_block_size": 256,
+      "reloc_count": 4,
+      "masked_ratio": 0.125,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_createCCtx",
+      "bytes": "f30f1efac5f96f0500000000488b0500000000554889e54883ec204889442410c5fa7f0424e800000000c9c3",
+      "mask": "ffffffffffffffff00000000ffffff00000000ffffffffffffffffffffffffffffffffffffff00000000ffff",
+      "func_size": 44,
+      "first_block_size": 44,
+      "reloc_count": 1,
+      "masked_ratio": 0.2727,
+      "confidence": "medium"
+    },
+    {
+      "name": "zstd.ZSTD_freeCCtx",
+      "bytes": "f30f1efa4885ff0f840000000048c7c0c0ffffff4883bfa0030000000f8500000000554889e541544531e453483bbfc002000000004531e4483bbfc8020000410f92c4488bb7680e00004889fb4800000000488b87880300004885c00f8400000000488bbf90030000ffd0488bbb880e0000e800000000c5f9efc0488bbbb00e000048c783880e00000000000048c783a80e000000000000c5f1efc948c783900e000000000000c5fe7f83680e0000c5fa7f8b980e0000c5f877e800000000488bb3c0020000c5f9efc0488b8388030000488bbb9003000048c783b00e00000000000048c7830003000000000000c5fe7f83c0020000c5fe7f83e00200004885",
+      "mask": "ffffffffffffffffff00000000ffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "func_size": 386,
+      "first_block_size": 256,
+      "reloc_count": 3,
+      "masked_ratio": 0.1094,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_CCtx_loadDictionary_advanced",
+      "bytes": "f30f1efa448b8f380e000048c7c0c4ffffff4585c90f8500000000554889e541574589c741564189ce41554989d541544989f4534889fb4883ec08488bb7680e00004800000000488b87880300004885c00f8400000000488bbf90030000ffd0488bbb880e0000e800000000c5f9efc048c783880e000000000000c5fe7f83680e0000c5f9efc048c783a80e00000000000048c783900e000000000000c5fa7f83980e00004d85e40f84000000004d000000004183fe010f84000000004883bba0030000000000488b83800300004885c00f8400000000488bbb900300004c89eec5f877ffd04889c148000000004c89e64c89ea4889cfe80000000048898368",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ff00000000ffffffffffff00000000ffffffffffff00000000ffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffff00000000ffffffff",
+      "func_size": 395,
+      "first_block_size": 256,
+      "reloc_count": 5,
+      "masked_ratio": 0.1719,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_CCtx_loadDictionary_byReference",
+      "bytes": "f30f1efa4531c0b901000000e900000000",
+      "mask": "ffffffffffffffffffffffffff00000000",
+      "func_size": 17,
+      "first_block_size": 17,
+      "reloc_count": 0,
+      "masked_ratio": 0.2353,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_CCtx_loadDictionary",
+      "bytes": "f30f1efa4531c031c9e900000000",
+      "mask": "ffffffffffffffffffff00000000",
+      "func_size": 14,
+      "first_block_size": 14,
+      "reloc_count": 0,
+      "masked_ratio": 0.2857,
+      "confidence": "medium"
+    },
+    {
+      "name": "zstd.ZSTD_CCtx_refCDict",
+      "bytes": "f30f1efa8b87380e000085c00f8500000000554889e541544989f453488bb7680e00004889fb4800000000488b87880300004800000000488bbf90030000ffd0488bbb880e0000e8000000004c89a3900e0000c5f9efc031c048c783880e00000000000048c783a80e000000000000c5fe7f83680e0000c5f9efc0c5fa7f83980e0000c5f8775b415c5dc30f1f44000048c7c0c4ffffffc30f1f8400000000004889f7e8000000000000",
+      "mask": "ffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffff00000000ffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff000000000000",
+      "func_size": 170,
+      "first_block_size": 170,
+      "reloc_count": 2,
+      "masked_ratio": 0.1294,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_CCtx_refPrefix_advanced",
+      "bytes": "f30f1efa8b87380e000085c00f8500000000554889e541564189ce41554989d541544989f453488bb7680e00004889fb4800000000488b87880300004885c00f8400000000488bbf90030000ffd0488bbb880e0000e800000000c5f9efc048c783880e000000000000c5fe7f83680e0000c5f9efc048c783a80e00000000000048c783900e000000000000c5fa7f83980e00004d000000004d000000004c89a3980e00004c89aba00e00004489b3a80e000031c0c5f8775b415c415d415e5dc348c7c0c4ffffffc30f1f8400000000004889f7e800000000e900000000",
+      "mask": "ffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ff00000000",
+      "func_size": 221,
+      "first_block_size": 221,
+      "reloc_count": 4,
+      "masked_ratio": 0.1448,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_CCtx_refPrefix",
+      "bytes": "f30f1efab901000000e900000000",
+      "mask": "ffffffffffffffffffff00000000",
+      "func_size": 14,
+      "first_block_size": 14,
+      "reloc_count": 0,
+      "masked_ratio": 0.2857,
+      "confidence": "medium"
+    },
+    {
+      "name": "zstd.ZSTD_sizeof_CCtx",
+      "bytes": "f30f1efa554889e54157415641554154534883ec384885ff0f8400000000488b97c0020000b8a8140000b9000000004c8ba7c80200004839fa480f44c14929d44901c4488b87880e00004883bf680e00000000004c03a7780e00004889fb4889c7e8000000004c8bb3b00e00004c01e0488945c04d85f60f8400000000498b064885c00f8400000000488b5048488b4020488d44501e48c1e003488945a0498b5e108b43304889df488945b0e8000000008b533085d20f8400000000488b435048c1e2044531e44801c2660f1f4400004c0360084883c01048000000004889dfe800000000418b86d00b00004d8b7e1883c0014c89ff4869c0c8010000488945",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "func_size": 583,
+      "first_block_size": 256,
+      "reloc_count": 4,
+      "masked_ratio": 0.1406,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_cParam_getBounds",
+      "bytes": "f30f1efa81ff910100000f8400000000000081ffca0000000f870000000083ff630f860000000083ef648300000000488d1500000000486304ba4801d03effe081fff60300000f870000000081ffe903000000008d8716fcffffba01000000c4e2f9f7d2f7c2f8140000000081e2010b0000000031c0b9ffffff7f81ffec030000000048c7c2d8ffffff31c031c948924889ce48c1e62089d14809f14889cac381ffe8030000000081ffe90300000f840000000081ff920100000f840000000081fff401000000000f1f84000000000031d231c0b90100000000000f1f44000031d2b806000000b91e0000000000669031d231c0b90200000000000f1f440000",
+      "mask": "ffffffffffffffffffffffff000000000000ffffffffffffffff00000000ffffffffff00000000ffffffff00000000ffffff00000000ffffffffffffffffffffffffffffffffffff00000000ffffffff00000000ffffffffffffffffffffffffffffffffffffffff00000000ffffffff00000000ffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffff00000000ffffffffffffffff00000000ffffffff00000000ffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffff00000000ffffffffffffffffff00000000ffffffffff",
+      "func_size": 590,
+      "first_block_size": 256,
+      "reloc_count": 8,
+      "masked_ratio": 0.2734,
+      "confidence": "medium"
+    },
+    {
+      "name": "zstd.ZSTD_CCtxParams_setParameter",
+      "bytes": "f30f1efa554889e541544989fc5389d381fe910100000f8400000000000081fef9030000000081fee7030000000081eee80300008300000000488d1500000000486304b24801d03effe0660f1f44000081feca0000000f870000000083fe630f860000000083ee648300000000488d1500000000486304b24801d03effe0669048c7c0d8ffffff5b415c5dc30f1f400081fe92010000000081fef40100000000bf92010000e80000000048830000000039d389d00f4dc348c1fa2039d00f4fc2418944245c000000000f1f8000000000bf92010000e80000000048830000000039d389d00f4dc348c1fa2039d00f4fc24189442458000000000f1f8000000000",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffff000000000000ffffffff00000000ffffffff00000000ffffffffffffff00000000ffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffff00000000ffffffff00000000ffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffff00000000ffffffffffff00000000ffff00000000ffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffff00000000ffff00000000ffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffff",
+      "func_size": 2416,
+      "first_block_size": 256,
+      "reloc_count": 8,
+      "masked_ratio": 0.2734,
+      "confidence": "medium"
+    },
+    {
+      "name": "zstd.ZSTD_CCtx_setParameter",
+      "bytes": "f30f1efa8b87380e000000000000830000000083fe650f870000000083fe640f840000000048c7c0c4ffffffc30f1f0081fe900100000000000081fe82000000000081fe820000000f860000000081fea40000000f870000000081fe9f000000000048c7c0d8ffffffc3660f1f44000048c7c0c4ffffff81fef90300000000c3000000004883bfa00300000000004883c710e900000000660f1f84000000000081feea030000000081fee7030000000081fe92010000000081fef401000000000000660f1f440000c747040100000000000f1f8000000000c74704010000008d469c8300000000e9000000000f1f4000c7470401000000e9000000000f1f4000",
+      "mask": "ffffffffffffffffffff00000000ff00000000ffffffffff00000000ffffffffff00000000ffffffffffffffffffffffffffffff000000000000ffffffff00000000ffffffffffffffff00000000ffffffffffffffff00000000ffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffff00000000ff00000000ffffffffffff00000000ffffffffff00000000ffffffffffffffffffffffffff00000000ffffffff00000000ffffffff00000000ffffffff000000000000ffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffff00000000ff00000000ffffffffffffffffffffffff00000000ffffffff",
+      "func_size": 311,
+      "first_block_size": 256,
+      "reloc_count": 11,
+      "masked_ratio": 0.3438,
+      "confidence": "medium"
+    },
+    {
+      "name": "zstd.ZSTD_CCtx_setFParams",
+      "bytes": "f30f1efa554889e5534889fb4883ec188955e831d285f6488975e00f95c2bec8000000e800000000488300000000488b5df8c9c30f1f40008b4de431d2bec90000004889df85c90f95c2e8000000004883000000008b45e831d24889dfbeca00000085c00f94c2e80000000031d2488b5df8c94883f888480f46c2c3",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffff00000000ffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffff",
+      "func_size": 124,
+      "first_block_size": 124,
+      "reloc_count": 2,
+      "masked_ratio": 0.1613,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_checkCParams",
+      "bytes": "f30f1efa55bf650000004889e5534883ec088b5d10e8000000004883f8880f870000000039d30f8c0000000048c1fa2039d30f8f00000000bf670000008b5d14e8000000004883f8880f870000000039d30f8c0000000048c1fa2039d30f8f00000000bf660000008b5d18e8000000004883f8880f870000000039d30f8c0000000048c1fa2039d30f8f00000000bf680000008b5d1ce8000000004883000000000000000048c1fa2000000000bf690000008b5d20e8000000004883000000000000000048c1fa2000000000bf6a0000008b5d24e8000000004883000000000000000048c1fa2000000000bf6b0000008b5d28e80000000048830000000039d3",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffff00000000ffffffff00000000ffffffffffffffff00000000ffffffffffffffffff00000000ffffffffffff00000000ffffffff00000000ffffffffffffffff00000000ffffffffffffffffff00000000ffffffffffff00000000ffffffff00000000ffffffffffffffff00000000ffffffffffffffffff00000000ffff0000000000000000ffffffff00000000ffffffffffffffffff00000000ffff0000000000000000ffffffff00000000ffffffffffffffffff00000000ffff0000000000000000ffffffff00000000ffffffffffffffffff00000000ffff00000000ffff",
+      "func_size": 285,
+      "first_block_size": 256,
+      "reloc_count": 13,
+      "masked_ratio": 0.4062,
+      "confidence": "medium"
+    },
+    {
+      "name": "zstd.ZSTD_CCtxParams_init_advanced",
+      "bytes": "f30f1efa4800000000554889e5534889fb4883ec28c5fa6f4510c5fa7f0424c5fa6f451cc5fa7f44240ce8000000004883c420488300000000488b5df8c9c390488d75104889df31d2e800000000488b5df831c0c9c3662e0f1f84000000000048c7c0ffffffffc3",
+      "mask": "ffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffff00000000ffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "func_size": 104,
+      "first_block_size": 104,
+      "reloc_count": 2,
+      "masked_ratio": 0.1538,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_CCtx_setCParams",
+      "bytes": "f30f1efa554889e5534889fb4883ec28c5fa6f4510c5fa7f0424c5fa6f451cc5fa7f44240ce8000000004883c420488300000000488b5df8c9c3660f1f4400008b5510be650000004889dfe8000000004883000000008b5514be670000004889dfe8000000004883000000008b5518be660000004889dfe8000000004883000000008b551cbe680000004889dfe8000000004883000000008b5520be690000004889dfe8000000004883000000008b5524be6a0000004889dfe8000000004883f8880f87000000008b5528be6b0000004889dfe80000000031d24883f888480f46c2e900000000",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffff00000000ffff00000000ffffffffffffffffffffffff00000000ffff00000000ffffffffffffffffffffffff00000000ffff00000000ffffffffffffffffffffffff00000000ffff00000000ffffffffffffffffffffffff00000000ffff00000000ffffffffffffffffffffffff00000000ffffffffffff00000000ffffffffffffffffffffffff00000000ffffffffffffffffffffff00000000",
+      "func_size": 231,
+      "first_block_size": 231,
+      "reloc_count": 8,
+      "masked_ratio": 0.2771,
+      "confidence": "medium"
+    },
+    {
+      "name": "zstd.ZSTD_CCtx_setParams",
+      "bytes": "f30f1efa554889e5534889fb4883ec28c5fa6f4510c5fa7f0424c5fa6f451cc5fa7f44240ce8000000004883c420488300000000488b5df8c9c3660f1f440000488b752c8b55344889dfe800000000488300000000c5fa6f45104883ec204889dfc5fa7f0424c5fa6f451cc5fa7f44240ce8000000004883c42031d2488b5df8c94883f888480f46c2c3",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffff00000000ffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffff",
+      "func_size": 138,
+      "first_block_size": 138,
+      "reloc_count": 2,
+      "masked_ratio": 0.1449,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_adjustCParams",
+      "bytes": "f30f1efa554889e54157415641554154534883ec48448b551c448b4d1448897590448b6518448b6d2048897db8bf65000000448b7524448b7d28488955b064488b1c252800000048895dc88b5d104489559c44894da0e800000000bf670000004889d048c1f82039c30f4ec339d389d30f4dd8e800000000448b4da0bf660000004889d048c1f8204139c1410f4ec14139d14189d1440f4dc844894da0e800000000bf680000004889d048c1f8204139c4410f4ec44139d44189d4440f4de0e800000000448b559cc5f96edbc4e3612245a0014889d0c4c1796ed4bf6900000048c1f8204139c2410f4ec24139d24189d2440f4dd0c4c36922ca01c5f96cc1c5",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "func_size": 483,
+      "first_block_size": 256,
+      "reloc_count": 2,
+      "masked_ratio": 0.0625,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_estimateCCtxSize_usingCCtxParams",
+      "bytes": "f30f1efa5531c94889fe4531c048c7c2ffffffff4889e54154534883ec3064488b1c252800000048895de84889fb488d7dc0e8000000008b8ba0000000000000008b45d8b90200000083e80383f8020f96c231c0837dc00e0f97c021d029c18b534c48c7c0ffffffff000000004883ec0831c0ffb398000000488d73604883bbd000000000ba01000000488d7dc00f95c04531c94531c0506affe8000000004883c420488b55e864482b1425280000000000488d65f05b415c5dc3e800000000",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffff00000000ffffffffffffffffffff00000000",
+      "func_size": 192,
+      "first_block_size": 192,
+      "reloc_count": 3,
+      "masked_ratio": 0.125,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_estimateCCtxSize_usingCParams",
+      "bytes": "f30f1efa554889e553488dbd00ffffff4881ec28010000c5fa6f451064488b042528000000488945e831c0c5fa7f0424c5fa6f451cc5fa7f44240ce8000000008b45284883c42083e8038300000000488dbd00ffffffc745a002000000e800000000488dbd00ffffffc745a001000000488985f8feffffe800000000488b95f8feffff4839c2480f43c2488b55e864482b1425280000000000488b5df8c9c390488dbd00ffffffe8000000000000e800000000",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffff00000000ffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffff000000000000ff00000000",
+      "func_size": 179,
+      "first_block_size": 179,
+      "reloc_count": 3,
+      "masked_ratio": 0.1676,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_estimateCCtxSize",
+      "bytes": "f30f1efa554889e54157415641554c8d2d00000000415441bc01000000534883ec48897d9464488b042528000000488945c831c0488d45a085ff48894598440f4ee74531ff66662e0f1f8400000000004c8d350000000031db498b16488b7d984531c031c94489e6e800000000c5f96f45a04883ec20c5fa7f0424c5fa6f45acc5fa7f44240ce8000000004883c42048000000004983c6084d000000004939df4c0f42fb4183c401443900000000488b45c864482b0425280000000000488d65d84c89f85b415c415d415e415f5dc390c5f96f45a04883ec20c5fa7f0424c5fa6f45acc5fa7f44240ce8000000004883c4204800000000e800000000",
+      "mask": "ffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffff00000000ffffffffff00000000ffffffffffffffffffffffffff00000000ffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffff00000000ff00000000",
+      "func_size": 252,
+      "first_block_size": 252,
+      "reloc_count": 5,
+      "masked_ratio": 0.1746,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_estimateCStreamSize_usingCCtxParams",
+      "bytes": "f30f1efa554889e54154534883ec40448b474c64488b042528000000488945e831c048c7c0ffffffff4585c00f8f000000004889fb4531c031c94889fe48c7c2ffffffff488d7dc0e800000000488b9398000000bf000002008b4dc0b8010000004885d2c4e2f1f7c0480f45fac4e2f3f7f74885f68b4b7c8bb380000000480f45f84531c04801f885c94c0f44c04531c9000000008b8ba0000000000000008b431c83e80383f8020f96c131c0837b040e0f97c021c8b90200000029c14883ec08488d7360488d7dc031c04883bbd00000000052ba010000000f95c0506affe8000000004883c420488b55e864482b1425280000000000488d65f05b415c5dc3",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffff00000000ffffffffffffffffff",
+      "func_size": 301,
+      "first_block_size": 256,
+      "reloc_count": 3,
+      "masked_ratio": 0.0938,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_estimateCStreamSize",
+      "bytes": "f30f1efa55c5f96ecf4889e541564531f641554c8d2d0000000041545389fb4883ec60c5f96f050000000064488b042528000000488945d831c0c4e27139c8c5f97ecae9000000000f1f840000000000c5fa6f0500000000c5f97f45b0c5fa6f0500000000c5fa7f45bcc5f96f45b04883ec20c5f97e4d8c31d24531c031c9488d7d9048c7c6ffffffffc5fa7f0424c5fa6f45bcc5fa7f44240ce800000000c5f96f4590c5fa7f0424c5fa6f459cc5fa7f44240ce800000000c5f96f0500000000c5f96e4d8c4939c6c5f1fec84c0f42f04883c420c5f97eca0000000085d20f8400000000c5f96f0500000000c5e9efd2c4e27139c0c4e2793dc2c5f97ec048",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffff00000000ffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffff00000000ffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffff00000000ffffffff00000000ffffffffffffffffffffffffffffffffffffff",
+      "func_size": 364,
+      "first_block_size": 256,
+      "reloc_count": 5,
+      "masked_ratio": 0.1719,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_getFrameProgression",
+      "bytes": "f30f1efa554889e54157415641554989fd4154534883ec388b863c0100000000000031c04883bef00d0000000000488b86080e0000482b86000e00004c8bb618030000c745a0000000004531ff4c01f0488945b8488b8620030000488945a8488945b0488b45b84d89750845897d2449894500488b45b049894510488b45a8498945188b45a0418945204883c4384c89e85b415c415d415e415f5dc30f1f40004c8ba6b00e00004d8bb424f00b0000498b842440010000498bbc24f80b0000418b9c24d40b00004c01f0488945b8418b8424d80b000048897db08945a041038424180100008945a439c30f830000000048897da84531ff660f1f840000000000",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffff",
+      "func_size": 400,
+      "first_block_size": 256,
+      "reloc_count": 1,
+      "masked_ratio": 0.0469,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_toFlushNow",
+      "bytes": "f30f1efa8b873c01000031c9000000004889c8c30f1f4000488bb7b00e00008b86d40b00003b86d80b00000000554889e54883ec202386d00b00004869d0c801000048894de0488975f04989d04c034608488955e8498d78104c8945f8e8000000004c8b45f8488b75f0488b55e8488b4de0498b4008488300000000492b80b80100004889c14803560848894df8488d7a10e800000000488b45f8c9c3",
+      "mask": "ffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffff",
+      "func_size": 157,
+      "first_block_size": 157,
+      "reloc_count": 2,
+      "masked_ratio": 0.1274,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_sequenceBound",
+      "bytes": "f30f1efa48b8abaaaaaaaaaaaaaa48f7e748c1ef0a48d1ea488d443a02c3",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "func_size": 30,
+      "first_block_size": 30,
+      "reloc_count": 0,
+      "masked_ratio": 0.0,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_mergeBlockDelimiters",
+      "bytes": "f30f1efa4989f948000000004989f04889f831c931d249c1e0044883ee0149000000000f1f4400008b78080000000048000000008b78040178144883c0104883c1014c00000000448b104500000000c5fa6f004889d74883c0104883c20148c1e7044883c101c4c17a7f04394c000000004889d0c30f1f0031d24889d0c3",
+      "mask": "ffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffff00000000ff00000000ffffffffffffffffffffffffffffff00000000ffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffff",
+      "func_size": 126,
+      "first_block_size": 126,
+      "reloc_count": 3,
+      "masked_ratio": 0.2222,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_writeSkippableFrame",
+      "bytes": "f30f1efa4c8d49084c000000004889c848c100000000418300000000554181c0502a4d184889d64883c7084889ca4889e54883ec10448947f8894ffc4c894df8e800000000488b45f8c9c30f1f44000049c7c1d6ffffff4c89c8c30f1f44000049c7c1baffffff4c89c8c30f1f44000049c7c1b8ffffff4c89c8c3",
+      "mask": "ffffffffffffffffff00000000ffffffffff00000000ffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "func_size": 123,
+      "first_block_size": 123,
+      "reloc_count": 2,
+      "masked_ratio": 0.1301,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_compressContinue",
+      "bytes": "f30f1efa5541b9010000004889e54883ec086a00e800000000c9c3",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffff00000000ffff",
+      "func_size": 27,
+      "first_block_size": 27,
+      "reloc_count": 0,
+      "masked_ratio": 0.1481,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_getBlockSize",
+      "bytes": "f30f1efa8b8ff4000000488b8788010000ba01000000c4e2f3f7f04885f6c4e2f1f7d2480f45c2c3",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "func_size": 40,
+      "first_block_size": 40,
+      "reloc_count": 0,
+      "masked_ratio": 0.0,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_compressBlock",
+      "bytes": "f30f1efa448b97f40000004c8b8f88010000b801000000c442abf7d94d85dbc4e2a9f7c04c0f45c84d00000000554531c94889e54883ec086a00e8000000005a59c9c30f1f44000048c7c0b8ffffffc3",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffff",
+      "func_size": 80,
+      "first_block_size": 80,
+      "reloc_count": 1,
+      "masked_ratio": 0.1,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_estimateCDictSize_advanced",
+      "bytes": "f30f1efa55b8010000004889e58b4d148b5518c4e2e9f7d0c4e2f1f7c08b4d284801d048c1e00283e9038300000000837d000000004883c23f4883e2c04801d0488d57074805403a00005d4883e2f84801c283fe01480f45c2c3",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "func_size": 90,
+      "first_block_size": 90,
+      "reloc_count": 1,
+      "masked_ratio": 0.0889,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_estimateCDictSize",
+      "bytes": "f30f1efa5548c7c2ffffffff41b8020000004889e5534883ec3864488b1c252800000048895de84889fb488d7dc04889d9e800000000c5f96f45c04883ec2031f64889dfc5fa7f0424c5fa6f45ccc5fa7f44240ce800000000488b55e864482b1425280000000000488b5df8c9c3e800000000",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffff00000000ffffffffffffff00000000",
+      "func_size": 115,
+      "first_block_size": 115,
+      "reloc_count": 2,
+      "masked_ratio": 0.1391,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_sizeof_CDict",
+      "bytes": "f30f1efa4800000000488b4f20b800000000bac01700004839f9480f44d0488b47284829c84801d0c30f1f800000000031c0c3",
+      "mask": "ffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "func_size": 51,
+      "first_block_size": 51,
+      "reloc_count": 0,
+      "masked_ratio": 0.0784,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_freeCDict",
+      "bytes": "f30f1efa4885ff0f8400000000554889f84889e54883ec20488b7020488b97a0170000488bbfa81700004800000000c5f9efc048c7406000000000c5fe7f4020c5fe7f40404885d20f8400000000488944240848897c24104889542418c5f877ffd2488b542418488b7c2410488b4424084889c6ffd2c931c0c3660f1f440000c5f9efc0488b482848c7406000000000c5fe7f4020c5fe7f404048000000004800000000c5f877c931c0c30f1f44000031c0c30f1f44000048000000004889042448897c2410488954241848894c2408c5f877ffd2488b0424483b442408488b542418488b7c00000000c931c0c3669048894424184889f7c5f877e800000000",
+      "mask": "ffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ff00000000ffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffff00000000",
+      "func_size": 332,
+      "first_block_size": 256,
+      "reloc_count": 4,
+      "masked_ratio": 0.125,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_createCDict_advanced2",
+      "bytes": "f30f1efa554889e5415741564155415441524c8d5510534881ec800100008995b8feffffc4c17e6f00898db0feffffc4c17a6f1a4889bd98feffffc4c1f97eddc4e3f916da0164488b042528000000488945c831c0c5fe7f85e0feffffc4c17e6f40204d85edc5f97f9da0feffff0f94c14885d2c5fe7f8500ffffffc4c17e6f40400f94c2c5fe7f8520ffffffc4c17e6f4060c5fe7f8540ffffffc4c17e6f8080000000c5fe7f8560ffffffc4c17e6f80a0000000c5fe7f4580c4c17e6f80c0000000c5fe7f45a038d10f8500000000418b4078c4c17a6f40044d89d64889f3c4c17a7e4814458b481c8985b4feffff458b602c458bb8a000000085c00f85ad",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "func_size": 1741,
+      "first_block_size": 256,
+      "reloc_count": 0,
+      "masked_ratio": 0.0156,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_getDictID_fromCDict",
+      "bytes": "f30f1efa48000000008b87b0170000c331c0c3",
+      "mask": "ffffffffff00000000ffffffffffffffffffff",
+      "func_size": 19,
+      "first_block_size": 19,
+      "reloc_count": 0,
+      "masked_ratio": 0.2105,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_CStreamInSize",
+      "bytes": "f30f1efab800000200c3",
+      "mask": "ffffffffffffffffffff",
+      "func_size": 10,
+      "first_block_size": 10,
+      "reloc_count": 0,
+      "masked_ratio": 0.0,
+      "confidence": "medium"
+    },
+    {
+      "name": "zstd.ZSTD_copyCCtx",
+      "bytes": "f30f1efa554889e5415641544989fc534881ec0801000064488b1c252800000048899c24f80000004889f3480000000031c94883faff48c7c0c4ffffff0f95c18300000000488b9424f800000064482b1425280000000f85000000004881c4080100005b415c415e5dc3660f1f44000031c948c7c2ffffffff48c7c0c4ffffff8300000000c5fa6f8380030000448b8be80d0000488d7424104c89e741b801000000c4c17a7f842480030000c4c17e6f442410488b8390030000c5fe7f442410c4c17e6f44243049898424900300008b8390010000c5fe7f442430c4c17e6f442450894c243031c9c5fe7f442450c4c17e6f442470c5fe7f442470c4c17e6f84",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "func_size": 772,
+      "first_block_size": 256,
+      "reloc_count": 2,
+      "masked_ratio": 0.0625,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_compressBegin",
+      "bytes": "f30f1efa89f131d231f6e900000000",
+      "mask": "ffffffffffffffffffffff00000000",
+      "func_size": 15,
+      "first_block_size": 15,
+      "reloc_count": 0,
+      "masked_ratio": 0.2667,
+      "confidence": "medium"
+    },
+    {
+      "name": "zstd.ZSTD_compress_usingDict",
+      "bytes": "f30f1efa554889e5415741564d89ce41554d89c54154534889fb488dbd50ffffff4881eca80000004c8b7d10448b65184889b540ffffff48899538ffffff4c89ea48898d30ffffff4489e664488b0c252800000048894dc831c94d85c9490f45cf4531c0e800000000c5f96f8550ffffff4585e44c8d8bd0010000b8030000004c898d48ffffff4c89cf488db570ffffffc5f97f45a0c5fa6f855cffffff440f44e0c745bc01000000c5fa7f45acc5fe6f45a04489e248c745c00000000048c7459000000000c5fe7f8570ffffffc5f877e8000000006a0031c941554c8b8d48ffffff4c89fa4531c04c89f64889dfe8000000005a59488300000000488b55c8",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffff00000000ffffffff",
+      "func_size": 354,
+      "first_block_size": 256,
+      "reloc_count": 2,
+      "masked_ratio": 0.0625,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_compressCCtx",
+      "bytes": "f30f1efa554889e541514531c96a00e800000000c9c3",
+      "mask": "ffffffffffffffffffffffffffffffff00000000ffff",
+      "func_size": 22,
+      "first_block_size": 22,
+      "reloc_count": 0,
+      "masked_ratio": 0.1818,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_CStreamOutSize",
+      "bytes": "f30f1efa55bf000002004889e5e8000000005d4883c007c3",
+      "mask": "ffffffffffffffffffffffffffff00000000ffffffffffff",
+      "func_size": 24,
+      "first_block_size": 24,
+      "reloc_count": 0,
+      "masked_ratio": 0.1667,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_compressBegin_advanced",
+      "bytes": "f30f1efa554889e541574989f741564989fe488dbde0feffff41554989d54154534889cbb91c0000004881ecf8000000c5fa6f45108b752864488b042528000000488945c831c08b5510f348ab488b452cc5fa7f85e4feffffc5fa6f451c48898500ffffff8b4534c5fa7f85f0feffff898508ffffff8d46fd83f8020f870000000083fa0e0f8600000000c7458001000000c7856cffffff02000000b802000000c5fa6f85e4feffff4883ec20898540ffffff48c78578ffffff00000200c745b802000000c5fa7f0424c5fa6f85f0feffffc5fa7f44240ce8000000004883c4204883f88848c7c0d6ff000000006a0031c94c89ea4c8d8de0feffff534531c0",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffff",
+      "func_size": 395,
+      "first_block_size": 256,
+      "reloc_count": 2,
+      "masked_ratio": 0.0625,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_compress_advanced",
+      "bytes": "f30f1efa554889e541574989cf41564d89ce41554989d541544989fc534c89c34883ec38c5fa6f4518488975c8c5fa7f0424c5fa6f4524c5fa7f44240ce8000000004883c4204883f88848c7c0d6ff00000000488d65d85b415c415d415e415f5dc3660f1f4400004d8d8c24d0010000488d751831d24c89cf4c894dc0e8000000006a004c8b4dc031c953488b55104531c04c89f64c89e7e8000000005a59488300000000488b75c84989d84c89f94c89ea4c89e7e800000000488d65d85b415c415d415e415f5dc3",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffff00000000ffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffff",
+      "func_size": 201,
+      "first_block_size": 201,
+      "reloc_count": 3,
+      "masked_ratio": 0.1194,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_compress",
+      "bytes": "f30f1efa554889e54157415641554154534881ec0010000048830c24004881ecc804000048897c24084989cf488d7c24104989d6b9950200004989f564488b04252800000048898424b814000031c0f348ab0fa231c983f8060f8700000000be02000000488d7c24104489442404894c2418e800000000488b7424084d89f84c89f1448b4c24044c89ea488d7c2410e800000000488bb424780e00004889c34800000000488b8424980300004885c00f8400000000488bbc24a0030000ffd0488bbc24980e0000e800000000c5f9efc0c5f1efc948c78424980e00000000000048c78424b80e000000000000488bbc24c00e000048c78424a00e000000000000",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffff00000000ffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "func_size": 490,
+      "first_block_size": 256,
+      "reloc_count": 3,
+      "masked_ratio": 0.0938,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_createCDict_advanced",
+      "bytes": "f30f1efa554889e541564189ceb91c00000041554989f531f641544989fc488dbdf0feffff534881ec000100008995ecfeffff64488b042528000000488945d831c0f348ab488dbdf0feffffe800000000c5fa6f45104489f14c89ee488b45404883ec204c8d85f0feffff4c89e7c5fa7f85f4feffffc5fa6f451c488945a8c5fa7f8500ffffffc5fa6f4530c5fa7f45984889442410c5fa7f04248b95ecfeffffe800000000488b55d864482b1425280000000000488d65e05b415c415d415e5dc3e800000000",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffff00000000ffffffffffffffffffffffffffff00000000",
+      "func_size": 199,
+      "first_block_size": 199,
+      "reloc_count": 2,
+      "masked_ratio": 0.0804,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_createCDict",
+      "bytes": "f30f1efa554889f141b8020000004889e541554989fd4154488d7db04989f4534883ec3864488b1c252800000048895dd889d348c7c2ffffffff89dee800000000488b050000000031c931d2c5f96f05000000004883ec404c89e64c89ef4889442430c5fa7f442420c5f96f45b0c5fa7f0424c5fa6f45bcc5fa7f44240ce8000000004883c440480000000085dbba030000000f44da8998b4170000488b55d864482b1425280000000000488d65e85b415c415d5dc3e800000000",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffff00000000ffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffff00000000",
+      "func_size": 187,
+      "first_block_size": 187,
+      "reloc_count": 3,
+      "masked_ratio": 0.1497,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_createCDict_byReference",
+      "bytes": "f30f1efa554889f141b8020000004889e541554989fd4154488d7db04989f4534883ec3864488b1c252800000048895dd889d348c7c2ffffffff89dee8000000004883ec4031c9ba01000000c5f96f0500000000488b05000000004c89e64c89ef4889442430c5fa7f442420c5f96f45b0c5fa7f0424c5fa6f45bcc5fa7f44240ce8000000004883c440480000000085dbba030000000f44da8998b4170000488b55d864482b1425280000000000488d65e85b415c415d5dc3e800000000",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffff00000000ffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffff00000000",
+      "func_size": 190,
+      "first_block_size": 190,
+      "reloc_count": 3,
+      "masked_ratio": 0.1474,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_initStaticCDict",
+      "bytes": "f30f1efa554989d34889cab8010000004889e541564155415441524c8d5510534889fb4881ec28010000418b7a08458b721864488b0c252800000048894dc84489c1458b4204c4e2c1f7f8458d66fdc4e2b9f7c04801f841b80200000048c1e0024183000000004183000000004883c73f41b8010000004883e7c04801f8488d7a074531e44883e7f883f901490f44fcf6c3070f85000000004c8d2c334c8da3c01700004d39e50f82000000004885db0f84000000004c8963304d89ee488d8407403a00004c8963384983e6c04c8963404c8b250000000048895b204c896b284c8973484c897350c6435800c7435c000000004c8963604839c60f8200000000",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffff00000000ffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000",
+      "func_size": 581,
+      "first_block_size": 256,
+      "reloc_count": 3,
+      "masked_ratio": 0.1094,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_compressBegin_usingCDict_advanced",
+      "bytes": "f30f1efa89c9e900000000",
+      "mask": "ffffffffffffff00000000",
+      "func_size": 11,
+      "first_block_size": 11,
+      "reloc_count": 0,
+      "masked_ratio": 0.3636,
+      "confidence": "medium"
+    },
+    {
+      "name": "zstd.ZSTD_compressBegin_usingCDict",
+      "bytes": "f30f1efa31d231c049c7c0ffffffff4889d14889c2e900000000",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffff00000000",
+      "func_size": 26,
+      "first_block_size": 26,
+      "reloc_count": 0,
+      "masked_ratio": 0.1538,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_compress_usingCDict",
+      "bytes": "f30f1efa55b8010000004889e541574989d74889c241564989ce31c941544989f44c89ce534889fb4883ec204c8945c8e8000000004883000000004883c4205b415c415e415f5dc30f1f8400000000004c8b45c84883c4204c89f14c89fa4c89e64889df5b415c415e415f5de900000000",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000",
+      "func_size": 113,
+      "first_block_size": 113,
+      "reloc_count": 1,
+      "masked_ratio": 0.1062,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_compress_usingCDict_advanced",
+      "bytes": "f30f1efa554889e541574989d741564989ce41544989f44c89ce534889fb4883ec20488b45108b4d184c8945c84889c2e8000000004883000000004883c4205b415c415e415f5dc30f1f8400000000004c8b45c84883c4204c89f14c89fa4c89e64889df5b415c415e415f5de900000000",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000",
+      "func_size": 113,
+      "first_block_size": 113,
+      "reloc_count": 1,
+      "masked_ratio": 0.1062,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_resetCStream",
+      "bytes": "f30f1efa554885f648c7c0ffffffff480f45c6be010000004889e541544989fc534889c3e8000000004883000000004889de4c89e7e8000000004883f8894819c048f7d04883e0c45b415c5dc3",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffff00000000ffffffffffffff00000000ffffffffffffffffffffffffffffffffffffff",
+      "func_size": 77,
+      "first_block_size": 77,
+      "reloc_count": 1,
+      "masked_ratio": 0.1558,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_initCStream_usingCDict_advanced",
+      "bytes": "f30f1efa554889e541574989f7be0100000041564d89c6534889fb4883ec18488955d0894dd8e8000000004883000000004883c4185b415e415f5dc30f1f40004c89f64889dfe80000000048830000000048c7c0c4ff00000000660f1f440000488b45d04c89fe4889df488943308b45d8894338e8000000004883000000004883c41831c05b415e415f5dc3",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffff00000000ffffffffffffffffffffffffffffffffffffffffffff00000000ffff00000000ffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffff00000000ffffffffffffffffffffffffff",
+      "func_size": 140,
+      "first_block_size": 140,
+      "reloc_count": 3,
+      "masked_ratio": 0.2,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_initCStream_usingCDict",
+      "bytes": "f30f1efa554889e541564989f6be01000000534889fbe8000000004883000000004c89f64889dfe8000000004883f8894819c048f7d04883e0c45b415e5dc3",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffff00000000ffff00000000ffffffffffffff00000000ffffffffffffffffffffffffffffffffffffff",
+      "func_size": 63,
+      "first_block_size": 63,
+      "reloc_count": 1,
+      "masked_ratio": 0.1905,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_initCStream_advanced",
+      "bytes": "f30f1efa554889e541574989d741564989f641544989cc534889fb4800000000837d2c014d19e4be010000004889dfe800000000488300000000488d65e05b415c415e415f5dc3660f1f8400000000004c89e64889dfe8000000004883f88848c7c0c4ff00000000c5fa6f45104883ec20c5fa7f0424c5fa6f451cc5fa7f44240ce8000000004883c4204883f88848c7c0d6ff00000000488b452cc5fa6f45104c89fa4c89f6c7433c000000004889df488943308b4534c5fa7f4314c5fa6f451c894338c5fa7f4320e80000000031d24883f888480f46c2488d65e05b415c415e415f5dc3",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffff00000000ffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffff",
+      "func_size": 229,
+      "first_block_size": 229,
+      "reloc_count": 4,
+      "masked_ratio": 0.1397,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_initCStream_usingDict",
+      "bytes": "f30f1efa554889e541574989d741564189ce41544989f4be01000000534889fbe8000000004883000000005b415c415e415f5dc30f1f40004489f2be640000004889dfe8000000004883000000004c89fa4c89e64889dfe80000000031d25b415c4883f888415e415f480f46c25dc3",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffff00000000ffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffff",
+      "func_size": 111,
+      "first_block_size": 111,
+      "reloc_count": 2,
+      "masked_ratio": 0.1802,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_initCStream_srcSize",
+      "bytes": "f30f1efa5548c7c0ffffffff4889e5415741564189f6be01000000534889fb4883ec084885d2480f45c24989c7e8000000004883000000004883c4085b415e415f5dc30f1f44000031f64889dfe80000000048830000000048c7c0c4ff000000000f1f80000000004489f2be640000004889dfe8000000004883000000004c89fe4889dfe80000000048830000000000000000",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffff00000000ffffffffffffffffffffffffffffffffffffffffffff00000000ffff00000000ffffffffff00000000ffffffffffffffffffffffffffffffffffffff00000000ffff00000000ffffffffffffff00000000ffff0000000000000000",
+      "func_size": 147,
+      "first_block_size": 147,
+      "reloc_count": 5,
+      "masked_ratio": 0.2721,
+      "confidence": "medium"
+    },
+    {
+      "name": "zstd.ZSTD_initCStream",
+      "bytes": "f30f1efa554889e541564189f6be01000000534889fbe8000000004883000000005b415e5dc3662e0f1f84000000000031f64889dfe8000000004883f88848c7c0c4ff000000004489f24889dfbe64000000e80000000031d25b415e4883f8885d480f46c2c3",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffff00000000ffff00000000ffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffff00000000ffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffff",
+      "func_size": 102,
+      "first_block_size": 102,
+      "reloc_count": 2,
+      "masked_ratio": 0.1961,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_compressStream2",
+      "bytes": "f30f1efa554889e54157415641554989fd89cf41544152534881ec900000004889759848895590898d64ffffff64488b0c252800000048894dc8488b4e1048394e080f8200000000488b4a10488b42084889d34839c80f820000000083ff020f8700000000418bb5380e000085f60f8500000000498bb5580e0000488d14304829ca4183bd8c000000010f850000000085ff0f85000000004881faffff01000f87000000004800000000498bb5400e00004839330f8500000000493b8d480e00000f8500000000488b4d9041837d10014d19ffc5fa6f01488941104183e7044983c702c4c17a7f85400e0000488b4110498995580e0000498985500e0000e99d",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffff00000000ffffffffff00000000ffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffff00000000ffffffffffffffffff00000000ff00000000ffffffffffffffffffffffff00000000ffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "func_size": 7105,
+      "first_block_size": 256,
+      "reloc_count": 5,
+      "masked_ratio": 0.1562,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_compressStream",
+      "bytes": "f30f1efa5531c94889e5534889fb4883ec08e800000000488300000000488b5df8c9c30f1f4400008b833c0100000000000083bb6c010000000000488b83100e0000482b83080e00000000488b8308030000488b5df8c9c30f1f840000000000488b93b00e0000488b5df8488b82080100004889c1482b8a40010000c9480f45c1c3660f1f440000488b8308030000482b83580e00000000",
+      "mask": "ffffffffffffffffffffffffffffffffffffff00000000ffff00000000ffffffffffffffffffffffffffffffffff00000000ffffffffff00000000ffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000",
+      "func_size": 152,
+      "first_block_size": 152,
+      "reloc_count": 3,
+      "masked_ratio": 0.1579,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_compressStream2_simpleArgs",
+      "bytes": "f30f1efa554889e541544989cc534883ec40488b018b4d1864488b1c252800000048895de8488b5d10488975d0488d75d0488945e0488955d8488d55b04c8945b04c894db8488b03488945c0e8000000004889c2488b45e049890424488b45c0488903488b45e864482b04252800000000004883c4404889d05b415c5dc3e800000000",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffff00000000",
+      "func_size": 131,
+      "first_block_size": 131,
+      "reloc_count": 1,
+      "masked_ratio": 0.0916,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_compress2",
+      "bytes": "f30f1efa554889e5415741564989ce41554989f5be010000004154534889fb4883ec38488955a84c8ba78c000000644c8b3c25280000004c897dc84d89c7e800000000488b55a8488d4dc04d89f0488b050000000048c745c0000000004c89ee4889df48c745b8000000004889838c000000488d45b86a02504d89f9e8000000004c89a38c0000005a594883000000004885c048c7c0baffffff480f4445c0488b55c864482b1425280000000000488d65d85b415c415d415e415f5dc3e800000000",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffff00000000",
+      "func_size": 194,
+      "first_block_size": 194,
+      "reloc_count": 3,
+      "masked_ratio": 0.1237,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_generateSequences",
+      "bytes": "f30f1efa554889e541574989f7415641554154534889fb4c89c74883ec28488955b848894db0644c8b2425280000004c8965c84d89c4e800000000488d55c4be820000004889df4989c6e8000000004883000000008b4dc448c7c0d8ffffff00000000488b55c864482b1425280000000f85000000004883c4285b415c415d415e415f5dc30f1f00488d55c4be900100004889dfe8000000004883000000008b55c448c7c0d8ffffff000000004c89f7e8000000004989c548000000004c89bbb00300004d89e04c89f24889c6c5f9efc0c4e3f92245b801488b4db04889dfc783a803000001000000c5fa7f83b8030000e8000000004c89ef488945b8e8de30",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffff00000000ffff00000000ffffffffffffffffffff00000000ffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffff00000000ffffffffffffffffffff00000000ffffffff00000000ffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffff",
+      "func_size": 305,
+      "first_block_size": 256,
+      "reloc_count": 5,
+      "masked_ratio": 0.1719,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_flushStream",
+      "bytes": "f30f1efa554889e54883ec2064488b042528000000488945f831c083bf6c01000000000048c745e00000000031c048c745f000000000488d55e0b901000000488945e8e800000000488b55f864482b1425280000000000c9c30f1f8000000000c5fa6f87400e0000488b87500e0000c5f97f45e0488900000000e800000000",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ff00000000",
+      "func_size": 127,
+      "first_block_size": 127,
+      "reloc_count": 2,
+      "masked_ratio": 0.1575,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_endStream",
+      "bytes": "f30f1efa554889e5534883ec2864488b1c252800000048895de84889fb83bf6c01000000000048c745d000000000c5f9efc0c5fa7f45d8488d55d0b9020000004889dfe8000000004883000000008b8b3c010000000000008b933c0e0000000000000f1f0066662e0f1f840000000000488b55e864482b1425280000000000488b5df8c9c30f1f00c5fa6f83400e0000488b83500e0000c5f97f45d0488900000000660f1f4400008b9314010000c1e2024863d2488d4400000000e800000000",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffff00000000ffffffffffff00000000ffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffff00000000ff00000000",
+      "func_size": 192,
+      "first_block_size": 192,
+      "reloc_count": 4,
+      "masked_ratio": 0.1875,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_compressSequences",
+      "bytes": "f30f1efa554889e541574989f741564d89c6415541544989d4534889fb4881ec980000004889b558ffffffbe0200000048894d984c894da8644c8b2c25280000004c896dc84c8b6d104c89eae8000000004889c2488300000000488b45c864482b0425280000000f8500000000488d65d84889d05b415c415d415e415f5dc390488d83f00000004c89ff4c89e94c89e6448b83b00200004889c248898568ffffffe800000000448b9b140100004989c04901c74c89e04c29c045000000004d85ed0f850000000048830000000041c70701000000b9030000008bb314010000498d140885f60f84000000004829c8488300000000488dbb28030000488955a8e8",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffff00000000ffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffff00000000ffffffffff00000000ffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffff00000000ffffffffffffffffffffffff",
+      "func_size": 1657,
+      "first_block_size": 256,
+      "reloc_count": 4,
+      "masked_ratio": 0.1406,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_compressSequencesAndLiterals",
+      "bytes": "f30f1efa4c8d5424084883e4e048c7c0beffffff41ff72f8554889e5415741564989ce415541544152534883c480488975984d8b3a4c894da064488b0c252800000048894dc8498b4a104d397a080f82000000004989d4be020000004889ca48894da84889fb4d89c5e8000000004883f8880f8700000000448b9b7401000048c7c0f2ffffff4585db0f8400000000448b937801000048c7c0d8ffffff4585d20f8500000000448b8b1401000048c7c0f2ffffff4585c90f8500000000488d83f0000000488b4da8488b7d984c89e6448b83b00200004889c248898570ffffffe8000000004889c14d85ed0f8400000000488b45984929cc48c78568ffffff00",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffff00000000ffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffff00000000ffffffffffffffffffffffffffffff",
+      "func_size": 2439,
+      "first_block_size": 256,
+      "reloc_count": 4,
+      "masked_ratio": 0.125,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_maxCLevel",
+      "bytes": "f30f1efab816000000c3",
+      "mask": "ffffffffffffffffffff",
+      "func_size": 10,
+      "first_block_size": 10,
+      "reloc_count": 0,
+      "masked_ratio": 0.0,
+      "confidence": "medium"
+    },
+    {
+      "name": "zstd.ZSTD_minCLevel",
+      "bytes": "f30f1efab80000feffc3",
+      "mask": "ffffffffffffffffffff",
+      "func_size": 10,
+      "first_block_size": 10,
+      "reloc_count": 0,
+      "masked_ratio": 0.0,
+      "confidence": "medium"
+    },
+    {
+      "name": "zstd.ZSTD_defaultCLevel",
+      "bytes": "f30f1efab803000000c3",
+      "mask": "ffffffffffffffffffff",
+      "func_size": 10,
+      "first_block_size": 10,
+      "reloc_count": 0,
+      "masked_ratio": 0.0,
+      "confidence": "medium"
+    },
+    {
+      "name": "zstd.ZSTD_getCParams",
+      "bytes": "f30f1efa5548c7c0ffffffff41b8030000004889e5534883ec184885d264488b1c252800000048895de84889fb480f44d0e800000000488b45e864482b04252800000000004889d8488b5df8c9c3e800000000",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffff00000000ffffffffffffffffffff00000000",
+      "func_size": 83,
+      "first_block_size": 83,
+      "reloc_count": 1,
+      "masked_ratio": 0.1446,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_getParams",
+      "bytes": "f30f1efa5548c7c0ffffffff41b8030000004889e5534883ec584885d264488b1c252800000048895c24484889fb480f44d04889e7e800000000c5f96f0424c744243c0100000048c744244000000000c5f97f442420c5fa6f44240c48c7432000000000c5fa7f44242cc5fe6f442420c5fe7f03488b44244864482b04252800000000004889d8c5f877488b5df8c9c3c5f877e800000000",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffff00000000",
+      "func_size": 152,
+      "first_block_size": 152,
+      "reloc_count": 1,
+      "masked_ratio": 0.0789,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_CCtxParams_registerSequenceProducer",
+      "bytes": "f30f1efa31c04885d2488997d0000000480f44f04889b7c8000000c3",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "func_size": 28,
+      "first_block_size": 28,
+      "reloc_count": 0,
+      "masked_ratio": 0.0,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_initStaticDDict",
+      "bytes": "f30f1efa554889f04889d64889ca4889e5534889fb4883ec1883e7070f95c1418300000000488dbad86a00004800000000000000004500000000488dbbd86a000044894de4488955e8e800000000448b4de4488b55e84889c64589c8b9010000004889dfe8000000004883000000004889d8488b5df8c9c30f1f840000000000483dd76a000000000000000031db4889d8488b5df8c9c3",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffff0000000000000000ff00000000ffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffff00000000ffff00000000ffffffffffffffffffffffffffffffffffffffffff0000000000000000ffffffffffffffffffffff",
+      "func_size": 151,
+      "first_block_size": 151,
+      "reloc_count": 4,
+      "masked_ratio": 0.2384,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_createDDict_advanced",
+      "bytes": "f30f1efa554189c84189d14889e541574156534883ec18488b45104885c00f94c148837d18000f94c200000000448945d84589cf4989f64889fb4800000000488b7d20bed86a0000ffd0448b45d84889c74800000000488b4520c5fa6f45104489f94c89f24889de48897dd8488987d06a0000c5fa7f87c06a0000e800000000488b7dd8488300000000e8000000009031ff4883c4184889f85b415e415f5dc3bfd86a0000e800000000448b45d84800000000",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffff00000000ff00000000ffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffff00000000",
+      "func_size": 179,
+      "first_block_size": 179,
+      "reloc_count": 4,
+      "masked_ratio": 0.1788,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_createDDict",
+      "bytes": "f30f1efa55c5f9efc031c931d24889e54883ec4048c744241000000000c5fa7f0424e800000000c9c3",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffff",
+      "func_size": 41,
+      "first_block_size": 41,
+      "reloc_count": 0,
+      "masked_ratio": 0.0976,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_createDDict_byReference",
+      "bytes": "f30f1efa55c5f9efc031c9ba010000004889e54883ec4048c744241000000000c5fa7f0424e800000000c9c3",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffff",
+      "func_size": 44,
+      "first_block_size": 44,
+      "reloc_count": 0,
+      "masked_ratio": 0.0909,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_freeDDict",
+      "bytes": "f30f1efa4800000000554889f84889e54883ec20488b30488b97c86a0000488bbfd06a000048000000004800000000488945e848897df0488955f8ffd2488b55f8488b7df0488b45e84889c6ffd2c931c0c3660f1f44000048000000004889c7e8000000000000660f1f84000000000031c0c30f1f4400004889f7488945f8e800000000488b00000000",
+      "mask": "ffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffff000000000000ffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffff00000000",
+      "func_size": 138,
+      "first_block_size": 138,
+      "reloc_count": 3,
+      "masked_ratio": 0.2174,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_estimateDDictSize",
+      "bytes": "f30f1efa4881c7d86a0000b8d86a000083fe01480f45c7c3",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffff",
+      "func_size": 24,
+      "first_block_size": 24,
+      "reloc_count": 0,
+      "masked_ratio": 0.0,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_sizeof_DDict",
+      "bytes": "f30f1efa4800000000488300000000488b47104805d86a0000c3660f1f44000031c0c30f1f440000b8d86a0000c3",
+      "mask": "ffffffffff00000000ffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "func_size": 46,
+      "first_block_size": 46,
+      "reloc_count": 1,
+      "masked_ratio": 0.1739,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_getDictID_fromDDict",
+      "bytes": "f30f1efa48000000008b87b46a0000c331c0c3",
+      "mask": "ffffffffff00000000ffffffffffffffffffff",
+      "func_size": 19,
+      "first_block_size": 19,
+      "reloc_count": 0,
+      "masked_ratio": 0.2105,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_sizeof_DCtx",
+      "bytes": "f30f1efa4800000000554889e5534889fb4883ec08488bbfe8750000e8000000004889c2488b834876000048038328760000488d8410f8760100488b5df8c9c331c0c3",
+      "mask": "ffffffffff00000000ffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "func_size": 67,
+      "first_block_size": 67,
+      "reloc_count": 1,
+      "masked_ratio": 0.1194,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_estimateDCtxSize",
+      "bytes": "f30f1efab8f8760100c3",
+      "mask": "ffffffffffffffffffff",
+      "func_size": 10,
+      "first_block_size": 10,
+      "reloc_count": 0,
+      "masked_ratio": 0.0,
+      "confidence": "medium"
+    },
+    {
+      "name": "zstd.ZSTD_initStaticDCtx",
+      "bytes": "f30f1efa40f6c7070f85000000004881fef77601000f8600000000488d87f8760100c5f9efc048c787d874000000000000488987207600004889f848c787fc7500000000000048c787287600000000000048c787487600000000000048c7876876000000000000c787707600000000000048c787e876010000000000c787e07500000100000048c787387600000100000848c7877c7600000000000048c787987500000000000048c787087600000000000048c787107600000000000048c78718760000000000004889b7d8750000c5fa7f87e8750000c30f1f84000000000031c0c3",
+      "mask": "ffffffffffffffffffff00000000ffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "func_size": 227,
+      "first_block_size": 227,
+      "reloc_count": 1,
+      "masked_ratio": 0.0352,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_createDCtx_advanced",
+      "bytes": "f30f1efa554889e54883ec20c5fa6f4510c4e1f97ec2c4e3f916c0014885d2400f94c64885c00f94c131c04038ce0f8500000000488b4d20c5f97f45e04885d20f840000000048894df84889cfbef8760100ffd2488b4df8c5f96f45e04885c00f8400000000488988c075000048c780d87500000000000048c780d87400000000000048c780fc7500000000000048c780487600000000000048c7806876000000000000c780707600000000000048c780e876010000000000c780e07500000100000048c780387600000100000848c7807c7600000000000048c780987500000000000048c780087600000000000048c780107600000000000048c780187600",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "func_size": 340,
+      "first_block_size": 256,
+      "reloc_count": 1,
+      "masked_ratio": 0.0469,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_createDCtx",
+      "bytes": "f30f1efa55bff87601004889e5e8000000004885c00f840000000048c780c075000000000000c5f9efc048c780d87500000000000048c780d87400000000000048c780fc7500000000000048c780487600000000000048c7806876000000000000c780707600000000000048c780e876010000000000c780e07500000100000048c780387600000100000848c7807c7600000000000048c780987500000000000048c780087600000000000048c780107600000000000048c780187600000000000048c780207600000000000048c7802876000000000000c5fa7f80b0750000c5fa7f80e87500005dc3",
+      "mask": "ffffffffffffffffffffffffffff00000000ffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "func_size": 234,
+      "first_block_size": 234,
+      "reloc_count": 1,
+      "masked_ratio": 0.0342,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_freeDCtx",
+      "bytes": "f30f1efa4885ff0f840000000048c7c0c0ffffff4883bfd8750000000f8500000000554889e541564154534889fb4883ec184c8ba7b87500004c8bb7c0750000488bbfe8750000e800000000488bb320760000c5f9efc0c7830076000000000000c5fa7f83e87500004885f60f84000000004d85e40f84000000004c89f741ffd4488b836876000048c78320760000000000004885c00f84000000008b937076000083fa060f840000000083fa070f84000000008300000000488b38488945d8e800000000488b45d8488b7830e800000000488b45d8488b7848e800000000488b7dd8e8000000000000660f1f44000031c0c30f1f440000488b836876000048",
+      "mask": "ffffffffffffffffff00000000ffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffff00000000ffffffffff00000000ff00000000ffffffffffffffff00000000ffffffffffffffffff00000000ffffffffffffffffff00000000ffffffffff000000000000ffffffffffffffffffffffffffffffffffffffffffff",
+      "func_size": 576,
+      "first_block_size": 256,
+      "reloc_count": 6,
+      "masked_ratio": 0.2109,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_copyDCtx",
+      "bytes": "f30f1efaba20760000e900000000",
+      "mask": "ffffffffffffffffffff00000000",
+      "func_size": 14,
+      "first_block_size": 14,
+      "reloc_count": 0,
+      "masked_ratio": 0.2857,
+      "confidence": "medium"
+    },
+    {
+      "name": "zstd.ZSTD_isFrame",
+      "bytes": "f30f1efa31c04883000000008b17b8010000008d8adb4ad002830000000083e2f031c081fa502a4d180f94c0c3",
+      "mask": "ffffffffffffffff00000000ffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffff",
+      "func_size": 45,
+      "first_block_size": 45,
+      "reloc_count": 1,
+      "masked_ratio": 0.1778,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_isSkippableFrame",
+      "bytes": "f30f1efa31c04883000000008b0783e0f03d502a4d180f94c00fb6c0c3",
+      "mask": "ffffffffffffffff00000000ffffffffffffffffffffffffffffffffff",
+      "func_size": 29,
+      "first_block_size": 29,
+      "reloc_count": 0,
+      "masked_ratio": 0.1379,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_frameHeaderSize",
+      "bytes": "f30f1efa48c7c0b8ffffff4883000000000fb6570489d689d04889d140c0ee06488d150000000083e103c0e8054889f783e703488b14fa488d3d00000000480314cf31c94084f60f94c14821c1f7d04801ca83e001488d440205c3",
+      "mask": "ffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "func_size": 91,
+      "first_block_size": 91,
+      "reloc_count": 1,
+      "masked_ratio": 0.1319,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_getFrameHeader_advanced",
+      "bytes": "f30f1efa554989fa4989f14889e54883ec20644c8b0425280000004c894424184989d085c90f8400000000b8010000004d85c00f84000000004885f60f8400000000c5f9efc041bb01000000c5fe7f07c5fa7f472083f9010f8400000000418b013d28b52ffd0f840000000083e0f03d502a4d180f8500000000b8080000004983f8070f860000000041c7421401000000418b0141c74218080000002d502a4d184189421c418b4104498902e9000000000f1f80000000004d00000000b805000000488b54241864482b1425280000000f8500000000c9c30f1f8400000000004885f60f84000000004983f8040f8700000000488d7c24144c89c24c890424c7",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffff00000000ffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffff00000000ffffffffffffffffffff00000000ffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffff00000000ffffffffffff00000000ffffffffffffffffffffffffff",
+      "func_size": 780,
+      "first_block_size": 256,
+      "reloc_count": 6,
+      "masked_ratio": 0.1875,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_getFrameHeader",
+      "bytes": "f30f1efa31c9e900000000",
+      "mask": "ffffffffffffff00000000",
+      "func_size": 11,
+      "first_block_size": 11,
+      "reloc_count": 0,
+      "masked_ratio": 0.3636,
+      "confidence": "medium"
+    },
+    {
+      "name": "zstd.ZSTD_getFrameContentSize",
+      "bytes": "f30f1efa554889e54883ec4064488b042528000000488945f831c04883000000008b078d90db4ad00283000000004889f24889fe488d7dc0e8000000004889c248c7c0feffffff4800000000837dd4014889d0480f4545c0488b55f864482b1425280000000000c9c30f1f80000000008d90e04ad0023d25b50000000083000000004883000000004889f24889fe488d7dc0e8000000004800000000488b45c0480000000048c7c0ffff000000004889f24889fe488d7dc0e800000000480000000000000f1f40004889f24889fe488d7dc0e80000000048000000000000e800000000",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffff00000000ffffffffffffffffffffff00000000ffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffff00000000ff00000000ffff00000000ffffffffffffffffffffff00000000ff00000000ffffffffff00000000ffffffffff00000000ffffffffffffffffffffff00000000ff000000000000ffffffffffffffffffffffffffffff00000000ff000000000000ff00000000",
+      "func_size": 227,
+      "first_block_size": 227,
+      "reloc_count": 9,
+      "masked_ratio": 0.3172,
+      "confidence": "medium"
+    },
+    {
+      "name": "zstd.ZSTD_readSkippableFrame",
+      "bytes": "f30f1efa554889e54157415641554154534883ec184983000000008b590448897dc84989ce4989d4448b394989f583fbf70f8700000000488d43084c89c64889cf4900000000e800000000000000004939dd0f82000000004800000000488b7dc848000000004d00000000418d87b0d5b2e7418904244883c4184889d85b415c415d415e415f5dc30f1f840000000000e8000000000000000048c7c3b8ff00000000660f1f440000498d76084889dae8000000000000662e0f1f84000000000048c7c3f2ff000000000f1f80000000004c89c64889cf4c8945c0e8000000000000000048837d0000000048c7c3eaffffff4939dd0f830000000048c7c3baffff",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffff00000000ff0000000000000000ffffffffff00000000ff00000000ffffffffff00000000ff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff0000000000000000ffffffffff00000000ffffffffffffffffffffffffffff000000000000ffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffff0000000000000000ffffff00000000ffffffffffffffffffffffff00000000ffffffffffff",
+      "func_size": 262,
+      "first_block_size": 256,
+      "reloc_count": 9,
+      "masked_ratio": 0.2891,
+      "confidence": "medium"
+    },
+    {
+      "name": "zstd.ZSTD_getDecompressedSize",
+      "bytes": "f30f1efa554889e5e80000000031d25d4883f8fe480f43c2c3",
+      "mask": "ffffffffffffffffff00000000ffffffffffffffffffffffff",
+      "func_size": 25,
+      "first_block_size": 25,
+      "reloc_count": 0,
+      "masked_ratio": 0.16,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_findFrameCompressedSize",
+      "bytes": "f30f1efa554889f24889fe4889e54883ec2064488b0c252800000048894df831c9488d7de0e800000000488b45e8488b55f864482b1425280000000000c9c3e800000000",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffff00000000ffffff00000000",
+      "func_size": 68,
+      "first_block_size": 68,
+      "reloc_count": 1,
+      "masked_ratio": 0.1765,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_findDecompressedSize",
+      "bytes": "f30f1efa554889e541554154534889f34883ec084883fe040f86000000004989fc4531ed418b042483e0f03d502a00000000488300000000418b44240483000000004883c00848000000004829c34901c448830000000048000000000f1f400049c7c5feffffff4883c4084c89e85b415c415d5dc30f1f004889de4c89e7e8000000004883000000004c01e849000000004889de4c89e7e800000000488300000000000049000000004500000000",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffff00000000ffff00000000ffffffffffff00000000ffffffffff00000000ffffffffffffffff00000000ff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffff00000000ffffffff00000000ffffffffffffff00000000ffff000000000000ff00000000ff00000000",
+      "func_size": 174,
+      "first_block_size": 174,
+      "reloc_count": 7,
+      "masked_ratio": 0.3333,
+      "confidence": "medium"
+    },
+    {
+      "name": "zstd.ZSTD_decompressBound",
+      "bytes": "f30f1efa554889e5415641554154534883ec2064488b042528000000488945d831c048000000004989fc4889f34500000000660f1f4400004883000000004901c44901d548000000004889da31c9488d7dc04c89e6e800000000488b55d0488b45c848830000000049c7c5feffffff488b45d864482b04252800000000004883c4204c89e85b415c415d415e5dc34500000000e800000000",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffff00000000ffffffffffffffff00000000ffffffffffffff00000000ffffffffffffffffffffffffff00000000ffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffff00000000ff00000000",
+      "func_size": 152,
+      "first_block_size": 152,
+      "reloc_count": 4,
+      "masked_ratio": 0.2368,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_decompressionMargin",
+      "bytes": "f30f1efa554889e54157415641554154534881ec9800000064488b042528000000488945c831c04885f60f8400000000488d8570ffffff4989fc4889f34531ed48898568ffffff488d4590c78550ffffff00000000c7854cffffff0000000048898560ff000000000f1f840000000000488b8570ffffff8b55a8c5f96e45a08b4db0c4e2793f8d50ffffff488d04404801d031d285c9c5f97e8d50ffffff0f95c2c5f97e8d4cffffff4d01fc488d04904901c54c00000000488bbd68ffffff31c94889da4c89e6e8000000004889da4c89e64c8b7580488bbd60ffffff4c8bbd78ffffffe8000000004883000000004983000000004983000000008b75a485f6",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffff00000000ffff00000000ffff00000000ffffffffff",
+      "func_size": 338,
+      "first_block_size": 256,
+      "reloc_count": 4,
+      "masked_ratio": 0.125,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_insertBlock",
+      "bytes": "f30f1efa4889d0488b97c074000048000000004800000000488997d87400004889f1482b97c87400004829d14889b7c874000048898fd07400004801c64889b7c0740000c3",
+      "mask": "ffffffffffffffffffffffffffffff00000000ff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "func_size": 69,
+      "first_block_size": 69,
+      "reloc_count": 1,
+      "masked_ratio": 0.1159,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_nextSrcSizeToDecompress",
+      "bytes": "f30f1efa488b87e0740000c3",
+      "mask": "ffffffffffffffffffffffff",
+      "func_size": 12,
+      "first_block_size": 12,
+      "reloc_count": 0,
+      "masked_ratio": 0.0,
+      "confidence": "medium"
+    },
+    {
+      "name": "zstd.ZSTD_nextInputType",
+      "bytes": "f30f1efa8b872c75000031d283e8028300000000488d15000000008b148289d0c3",
+      "mask": "ffffffffffffffffffffffffffffffff00000000ffffff00000000ffffffffffff",
+      "func_size": 33,
+      "first_block_size": 33,
+      "reloc_count": 1,
+      "masked_ratio": 0.2424,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_decompressContinue",
+      "bytes": "f30f1efa554989cb4989d14889e5534883ec288b8f2c750000488b87e07400008d51fd8300000000448b972875000045000000004c39c0ba01000000490f47c04885c0480f44c2490000000049c7c1b8ffffff488b5df84c89c8c9c30f1f4000488b87c07400004d0000000048000000004889c24989f2482b97c87400004929d2c4e1f96ecec4c1f96ec2c4e3f922c001c5fa7f87d0740000c5f16cc1c5fa7f87c0740000488b97187500004c01c24889971875000083f9070f87000000004889f3488d35000000004c89c84989fa48630c8e4801f13effe10f1f80000000008b972875000083fa010f840000000083fa020f840000000085d20f8500000000",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffff00000000ffffffff00000000",
+      "func_size": 1632,
+      "first_block_size": 256,
+      "reloc_count": 5,
+      "masked_ratio": 0.1562,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_decompressBegin",
+      "bytes": "f30f1efa5531c04889e54883ec1048833d5a00000000000048897c2408e800000000488b7c240883bf9875000001c5f9efc0488987f07601004819c0c5fa7f8718750000c5f9efc083e004c5fe7f87c0740000c5f96f0500000000c787382800000c00000c4883c001488987e074000048b801000000040000004889873c680000488d4720488907488d873018000048894708488d872810000048894710488d87382800004889471831c0c787f875000000000000c787e075000001000000c7874468000008000000c5fa7f8728750000c5f877c9c3",
+      "mask": "ffffffffffffffffffffffffffffffffffff000000000000ffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "func_size": 214,
+      "first_block_size": 214,
+      "reloc_count": 1,
+      "masked_ratio": 0.0654,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_decompressBegin_usingDict",
+      "bytes": "f30f1efa554889e541554989d541544989f4534889fb4883ec08e8000000004883000000004d000000004d0000000049830000000041813c2437a400000000488b83c07400004c89e2488983d8740000482b83c87400004829c24c89a3c87400004d01ec488993d07400004c89a3c074000031c04883c4085b415c415d5dc390418b4424044c89ea488d7b204c89e68983f8750000e8000000004889c248c7c0e2ffffff488300000000488b05000000004c01e24d01ec4889d148898330750000488b83c07400004c89a3c0740000488983d8740000482b83c87400004829c1488993c874000048898bd07400000000",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffff00000000ff00000000ff00000000ffff00000000ffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffff00000000ffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000",
+      "func_size": 240,
+      "first_block_size": 240,
+      "reloc_count": 5,
+      "masked_ratio": 0.1667,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_decompressBegin_usingDDict",
+      "bytes": "f30f1efa554889e54883e4e04883ec204885f60f8400000000488b4610480346084889742410483987d874000048897c24180f95c00fb6c08987fc750000e8000000004883f8880f8700000000488b742410488b7c24188b86b46a0000488b56088987f8750000488b4610c4e1f96ed24801d0c4e1f96ed8c4e3e922c8018b86b86a0000c4e3e122c201c4e37d38c101c5fe7f87c074000000000000488b050000000048898730750000488d4618488907488d862818000048894708488d862010000048894710488d863028000048894718488b86346800004889873c6800008b863c680000898744680000c5f87731c0c9c30f1f440000e8000000004883f8",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffff",
+      "func_size": 290,
+      "first_block_size": 256,
+      "reloc_count": 3,
+      "masked_ratio": 0.0938,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_getDictID_fromDict",
+      "bytes": "f30f1efa31c0488300000000813f37a400000000c30f1f008b4704c3",
+      "mask": "ffffffffffffffff00000000ffffffff00000000ffffffffffffffff",
+      "func_size": 28,
+      "first_block_size": 28,
+      "reloc_count": 1,
+      "masked_ratio": 0.2857,
+      "confidence": "medium"
+    },
+    {
+      "name": "zstd.ZSTD_getDictID_fromFrame",
+      "bytes": "f30f1efa55c5f9efc04889e54883ec4064488b14252800000048895424384889f2c5fe7f04244889fe4889e7c5f97f442420c5f877e8000000004883f889b8000000000f4244241c488b54243864482b1425280000000000c9c3e800000000",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffff00000000",
+      "func_size": 95,
+      "first_block_size": 95,
+      "reloc_count": 1,
+      "masked_ratio": 0.1263,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_DStreamInSize",
+      "bytes": "f30f1efab803000200c3",
+      "mask": "ffffffffffffffffffff",
+      "func_size": 10,
+      "first_block_size": 10,
+      "reloc_count": 0,
+      "masked_ratio": 0.0,
+      "confidence": "medium"
+    },
+    {
+      "name": "zstd.ZSTD_DCtx_refDDict",
+      "bytes": "f30f1efa8b971c76000048c7c0c4ffffff00000000554889e54157415641544989f4534889fb4883ec20488bbfe8750000e800000000c5f9efc0c7830076000000000000c5fa7f83e87500004d000000004c89a3f0750000c78300760000ffffffff83bb1076000000000031c04883c4205b415c415e415f5dc3660f1f440000c30f1f80000000004c8b8308760000488b93b07500004c8bb3c07500004c8bbbb87500004d85c00f8400000000498b4010498b580848c1e0024839d80f82000000004889de48c1e6044885d20f84000000004c8945d04c89f7488975d8ffd2488b55d831f64889c7e8000000004c8b45d04889c7498b50084885ff0f84d70100",
+      "mask": "ffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffff",
+      "func_size": 767,
+      "first_block_size": 256,
+      "reloc_count": 4,
+      "masked_ratio": 0.125,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_dParam_getBounds",
+      "bytes": "f30f1efa81ffec030000000081ffe7030000000031d231c0be01000000489248c1e62089d14809f14889cac30f1f400081ffed030000000031d2b800040000be00000200489248c1e62089d14809f14889cac30f1f440000830000000031d2b80a000000be1f000000489248c1e62089d14809f14889cac30f1f84000000000031c048c7c2d8ffffff31f6489248c1e62089d14809f14889cac3",
+      "mask": "ffffffffffffffff00000000ffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "func_size": 154,
+      "first_block_size": 154,
+      "reloc_count": 2,
+      "masked_ratio": 0.1039,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_DCtx_setMaxWindowSize",
+      "bytes": "f30f1efa554889e541544989fcbf64000000534889f3e800000000418b8c241c76000048c7c0c4ffffff000000004889d1b80100000048c1fa20c4e2e9f7d04800000000c4e2f1f7c0480000000049899c243876000031c05b415c5dc30f1f005b48c7c0d6ffffff415c5dc3",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffff00000000ffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "func_size": 108,
+      "first_block_size": 108,
+      "reloc_count": 2,
+      "masked_ratio": 0.1481,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_DCtx_getParameter",
+      "bytes": "f30f1efa83000000008d8618fcffff83f8050f870000000081eee90300008300000000488d0d00000000486304b14801c83effe00f1f40008b8710760000890231c0c30f1f4400008b8718760000890231c0c30f1f4400008b8714760000890231c0c30f1f4400008b8780760000890231c0c30f1f4400008b879c750000890231c0c30f1f440000b81f00000031c9f30fbd8f3876000029c8890231c0c366908b8798750000890231c0c30f1f44000048c7c0d8ffffffc3",
+      "mask": "ffffffffff00000000ffffffffffffffffffffff00000000ffffffffffffff00000000ffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "func_size": 184,
+      "first_block_size": 184,
+      "reloc_count": 2,
+      "masked_ratio": 0.087,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_DCtx_setParameter",
+      "bytes": "f30f1efa8b8f1c76000048c7c0c4ffffff00000000554889e541544989fc5389d383fe640f84000000008d8618fcffff83f8050f870000000081eee903000083fe040f8700000000488d1500000000486304b24801d03effe00f1f8000000000c30f1f8000000000bfeb030000e8000000004883f8880f870000000039d30f8c0000000048c1fa2039d30f8f000000004983bc24d8750000000f850000000041899c2410760000660f1f84000000000031c05b415c5dc3660f1f840000000000bfea030000e8000000004883f8880f870000000039d30f8c0000000048c1fa2039d30f8f0000000041899c249c7500000000660f1f440000bfe9030000e82efd",
+      "mask": "ffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffff00000000ffffffffffffffffffffff00000000ffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffff00000000ffffffff00000000ffffffffffffffff00000000ffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffff00000000ffffffff00000000ffffffffffffffff00000000ffffffffffff00000000ffffffffffffffffffffffffffff",
+      "func_size": 578,
+      "first_block_size": 256,
+      "reloc_count": 7,
+      "masked_ratio": 0.2344,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_DCtx_setFormat",
+      "bytes": "f30f1efa89f2bee8030000e900000000",
+      "mask": "ffffffffffffffffffffffff00000000",
+      "func_size": 16,
+      "first_block_size": 16,
+      "reloc_count": 0,
+      "masked_ratio": 0.25,
+      "confidence": "medium"
+    },
+    {
+      "name": "zstd.ZSTD_DCtx_reset",
+      "bytes": "f30f1efa8d46fe83e6fd8300000000c7871c76000000000000c7877c76000000000000c787e075000001000000830000000031c0c30f1f0083000000008b871c7600000000000048c7c0c4ffffffc390554889fa4889e54883ec10488bbfe8750000488955f8e800000000488b55f8c5f9efc031c0c782007600000000000048c7823876000001000008c782807600000000000048c7829875000000000000c782107600000000000048c7821476000000000000c5fa7f82e8750000c9c3",
+      "mask": "ffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffff00000000ffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "func_size": 190,
+      "first_block_size": 190,
+      "reloc_count": 2,
+      "masked_ratio": 0.1053,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_initDStream",
+      "bytes": "f30f1efa55be010000004889e5534889fb4883ec08e800000000488300000000488b5df8c9c3662e0f1f84000000000031f64889dfe80000000048830000000083bb9875000001488b5df8c94819c083e0044883c001c3",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffff00000000ffff00000000ffffffffffffffffffffffffffffffffffffffffffff00000000ffff00000000ffffffffffffffffffffffffffffffffffffffffffffff",
+      "func_size": 87,
+      "first_block_size": 87,
+      "reloc_count": 2,
+      "masked_ratio": 0.1839,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_initDStream_usingDDict",
+      "bytes": "f30f1efa554889e541564989f6be01000000534889fbe8000000004883000000005b415e5dc3662e0f1f8400000000004c89f64889dfe80000000048830000000083bb98750000015b4819c0415e5d83e0044883c001c3",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffff00000000ffff00000000ffffffffffffffffffffffffffffffffffffffffffff00000000ffff00000000ffffffffffffffffffffffffffffffffffffffffffff",
+      "func_size": 87,
+      "first_block_size": 87,
+      "reloc_count": 2,
+      "masked_ratio": 0.1839,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_resetDStream",
+      "bytes": "f30f1efa55be010000004889e5534889fb4883ec08e80000000048830000000083bb98750000014819c083e0044883c001488b5df8c9c3",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffff00000000ffff00000000ffffffffffffffffffffffffffffffffffffffffffffff",
+      "func_size": 55,
+      "first_block_size": 55,
+      "reloc_count": 1,
+      "masked_ratio": 0.1455,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_decodingBufferSize_min",
+      "bytes": "f30f1efab8000002004839c7480f46c7488d4447404839f0480f47c6c3",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "func_size": 29,
+      "first_block_size": 29,
+      "reloc_count": 0,
+      "masked_ratio": 0.0,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_estimateDStreamSize",
+      "bytes": "f30f1efa5548c7c6ffffffff4889e54154534889fbe8000000004989c4e800000000ba000002004839d3480f47da4c01e04801d85b415c5dc3",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffff00000000ffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffff",
+      "func_size": 57,
+      "first_block_size": 57,
+      "reloc_count": 1,
+      "masked_ratio": 0.1404,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_estimateDStreamSize_fromFrame",
+      "bytes": "f30f1efa554889e54883ec4064488b142528000000488955f84889f24889fe488d7dc0e8000000004883000000004800000000488b7dc8ba0000008048c7c0f0ffffff4800000000e800000000488b55f864482b1425280000000000c9c3669048c7c0b8ff00000000e800000000",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffff00000000ff00000000ffffffffffffffffffffffffffffffffff00000000ff00000000ffffffffffffffffffffff00000000ffffffffffffffffff00000000ff00000000",
+      "func_size": 110,
+      "first_block_size": 110,
+      "reloc_count": 4,
+      "masked_ratio": 0.2909,
+      "confidence": "medium"
+    },
+    {
+      "name": "zstd.ZSTD_decompressBlock",
+      "bytes": "f30f1efa488b87c0740000c787e075000000000000480000000048000000004989c14989f24c2b8fc87400004d29cac4e1f96ecec4c1f96ec2c4e3f922c001c5fa7f87d0740000c5f16cc1c5fa7f87c074000048c7c0b8ffffff4981f8000000000000554531c94889e54883ec10488975f048897df8e800000000488300000000488b75f0488b7df84801c64889b7c0740000c9c30f1f00c3",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffff00000000ff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffff00000000ffff00000000ffffffffffffffffffffffffffffffffffffffffffffffff",
+      "func_size": 153,
+      "first_block_size": 153,
+      "reloc_count": 2,
+      "masked_ratio": 0.1307,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_decompress_usingDict",
+      "bytes": "f30f1efa554889e56a00ff7510e800000000c9c3",
+      "mask": "ffffffffffffffffffffffffffff00000000ffff",
+      "func_size": 20,
+      "first_block_size": 20,
+      "reloc_count": 0,
+      "masked_ratio": 0.2,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_decompressDCtx",
+      "bytes": "f30f1efa8b87007600004989fa83000000008300000000554889e54883ec30488bbfe87500004c8945d848894de0488955e8488975f04c8955f8e8000000004c8b55f8c5f9efc04531c9488b75f0488b55e8488b4de04c8b45d84c89d741c7820076000000000000c4c17a7f82e8750000c9e900000000660f1f840000000000c78700760000000000004d8b8af07500004c89d7e900000000",
+      "mask": "ffffffffffffffffffffffffffff00000000ff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000",
+      "func_size": 153,
+      "first_block_size": 153,
+      "reloc_count": 2,
+      "masked_ratio": 0.1307,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_decompress",
+      "bytes": "f30f1efa554889e541574989cf41564989d641554989f541544989fcbff8760100534883ec08e8000000004885c00f840000000048c780c075000000000000c5f9efc04889c34c89e648c780d8750000000000004889c74d89f84c89f148c780d8740000000000004c89ea48c780fc7500000000000048c780487600000000000048c7806876000000000000c780707600000000000048c780e876010000000000c780e07500000100000048c780387600000100000848c7807c7600000000000048c780987500000000000048c780087600000000000048c780107600000000000048c780187600000000000048c780207600000000000048c7802876000000",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "func_size": 321,
+      "first_block_size": 256,
+      "reloc_count": 1,
+      "masked_ratio": 0.0312,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_decompressStream",
+      "bytes": "f30f1efa5549c7c1b8ffffff4889e5415741564155415441524989f2534889fb4881ec90000000488b36498b4a10644c8b3425280000004c8975c84989d6488b42104c8b5a084c8b02488d140e498b7a0848895588488955a84939c30f82000000004839cf0f82000000008b931c76000083bb807600000000004d8d24004b8d0c184801fe4c8955804c89a568ffffff4c8d2d0000000048894d984889759048898558ffffff4c899d50ffffff4c89b560ffffff83fa040f870000000049634495004c01e83effe00f1f840000000000000000004839b388760000410f94c148398b987600000f94c141000000004839bb90760000000049c7c198ffffff488b",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffff00000000ffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffff00000000ffffffffffffffffff",
+      "func_size": 4382,
+      "first_block_size": 256,
+      "reloc_count": 4,
+      "masked_ratio": 0.125,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_decompressStream_simpleArgs",
+      "bytes": "f30f1efa554889e541544989cc534883ec40488b0164488b1c252800000048895de8488b5d10488975d0488d75d0488945e0488955d8488d55b04c8945b04c894db8488b03488945c0e8000000004889c2488b45e049890424488b45c0488903488b45e864482b04252800000000004883c4404889d05b415c5dc3e800000000",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffff00000000",
+      "func_size": 128,
+      "first_block_size": 128,
+      "reloc_count": 1,
+      "masked_ratio": 0.0938,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_DCtx_loadDictionary_advanced",
+      "bytes": "f30f1efa448b8f1c76000048c7c0c4ffffff4585c90f8500000000554889e541574589c741564189ce41554989f541544989d4534889fb4883ec08488bbfe8750000e800000000c5f9efc0c7830076000000000000c5fa7f83e87500004d000000004d000000004883ec204489f94489f24c89e6c5fa6f83b07500004c89efc5fa7f0424488b83c07500004889442410e8000000004883c420488983e87500004800000000488983f0750000c78300760000ffffffff31c0488d65d85b415c415d415e415f5dc3660f1f840000000000c30f1f800000000048c7c0c0ff00000000",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffff00000000ff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000",
+      "func_size": 225,
+      "first_block_size": 225,
+      "reloc_count": 3,
+      "masked_ratio": 0.1244,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_initDStream_usingDict",
+      "bytes": "f30f1efa554889e541574989f7be0100000041564989d6534889fb4883ec08e8000000004883000000004883c4085b415e415f5dc30f1f004c89f24c89fe4889dfe80000000048830000000083bb98750000014819c04883c40883e0045b415e4883c001415f5dc3",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffff00000000ffffffffffffffffffffffffffffffffffffffffffffffff00000000ffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "func_size": 104,
+      "first_block_size": 104,
+      "reloc_count": 2,
+      "masked_ratio": 0.1538,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZSTD_DCtx_refPrefix_advanced",
+      "bytes": "f30f1efa554189c8b9010000004889e5534889fb4883ec08e800000000488300000000c783007600000100000031c0488b5df8c9c3",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffff00000000ffffffffffffffffffffffffffffffffffff",
+      "func_size": 53,
+      "first_block_size": 53,
+      "reloc_count": 1,
+      "masked_ratio": 0.1509,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZDICT_getDictHeaderSize",
+      "bytes": "f30f1efa48c7c0e2ffffff488300000000813f37a400000000c3660f1f440000554889e54156534883ec1048897de8bf00160000488975e0e800000000bf002200004889c3e8000000004889c64989c648000000004800000000488b0500000000c5f96f05000000004889dfc7830808000000000000488b4de0488b55e8488983f4150000c5fa7f83e4150000e8000000004889df488945e8e8000000004c89f7e800000000488b45e84883c4105b415e5dc348c7c0c0ff00000000",
+      "mask": "ffffffffffffffffffffffffff00000000ffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffff00000000ffffffffffffff00000000ff00000000ffffff00000000ffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffff00000000ffffffff00000000ffffffffffffffffffffffffffffffffffff00000000",
+      "func_size": 188,
+      "first_block_size": 188,
+      "reloc_count": 6,
+      "masked_ratio": 0.2553,
+      "confidence": "medium"
+    },
+    {
+      "name": "zstd.ZDICT_finalizeDictionary",
+      "bytes": "f30f1efa55b8030000004889e54157415641554154534881ec380100004889bdb0feffff4c8985b8feffff644c8b2425280000004c8965c8448b65184585e4440f44e04881feff0000000f86000000004989f74889cb4839ce0f82000000008b45204d89c84989d5448b4d1cc785c0feffff37a430ec85c00f84000000008985c4feffff4183f9010f87000000004883ec08488b8db8feffff4489e2bef80000004151448b4d10488dbdc8feffff534155e8000000004883c4204889c74989c4e80000000085c00f8500000000498d4c24084c89f8488d140b4829c84939d7480f42d84883fb070f87000000004983c4104d39e70f820000000041bf08000000",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffff00000000ffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffff00000000ffffffffffff",
+      "func_size": 762,
+      "first_block_size": 256,
+      "reloc_count": 4,
+      "masked_ratio": 0.1406,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZDICT_trainFromBuffer_cover",
+      "bytes": "f30f1efa554889e541574989d7415641554154534881ecb8000000448b65108b553448898d48ffffff4889bd40ffffff4585e40f94c0644c8b3425280000004c8975c8448b75148915000000004585f60f94c109c84539f40f92c1000000004489e04989f5480000000085d20f8f0000000049c7c0d6ff000000000f1f4400004489c34585c00f84000000004881feff0000000000488d8570ffffff4589f089d94c89fec5fb100500000000488b9548ffffff4889c748898530ffffffe8000000004989c04883f8880f8600000000488b45c864482b0425280000000f8500000000488d65d84c89c05b415c415d415e415f5dc30f1f40000000000049c7c0ba",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffff00000000ffffffffffffff00000000ffffffff00000000ffffffffff00000000ffffffffffffffffffffffffff00000000ffffffffff00000000ffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffff00000000ffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffff00000000ffffffff",
+      "func_size": 1251,
+      "first_block_size": 256,
+      "reloc_count": 6,
+      "masked_ratio": 0.1875,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZDICT_optimizeTrainFromBuffer_cover",
+      "bytes": "f30f1efa55c5f957c04889e541574989ff4156415541544152534881eca0010000c4c17b1061104889b5a0feffff48899560feffffc5fb100d00000000c5dbc2c00248898d58feffff458b610444898568feffffc4e3594bf100644c8b2c25280000004c896dc84d89cdc5fb11b5b0feffff4585e40f850000000041be0200000041bc0600000041ba08000000418b45008985a8feffff85c00f8500000000c785a8feffffd0070000bb9e07000041b932000000418b5508c5fb10adb0feffffb828000000c5f957c085d20f45c2c5f92fc589859cfeffff418b45248985b8feffff0f8300000000c5f92f2d000000000f87000000004539d10f820000000044",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffff00000000ffff00000000ffffffffff00000000ff",
+      "func_size": 2623,
+      "first_block_size": 256,
+      "reloc_count": 3,
+      "masked_ratio": 0.1094,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZDICT_optimizeTrainFromBuffer_fastCover",
+      "bytes": "f30f1efa55c5f957c04889e541574156415541544152534881ec20020000c4c17b1079184889bdc8fdffff4889b508feffffc5fb100d00000000c5c3c2c002488995f8fdffff458b610448898df0fdffff44898504feffffc4e3414bd100644c8b0425280000004c8945c84d89c8c5fb119590feffff4585e40f8500000000418b0041bd0200000041bc0600000041be08000000898598feffff85c00f8500000000c78598feffffd0070000bb9e07000041ba32000000418b700c458b4808c5f957c0b828000000c5fb109590feffff85f60f45c64585c989858cfeffffb814000000440f44c8c5f92fc2418b403089859cfeffff0f8300000000c5f92f150d",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffff",
+      "func_size": 3123,
+      "first_block_size": 256,
+      "reloc_count": 2,
+      "masked_ratio": 0.0625,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZDICT_trainFromBuffer",
+      "bytes": "f30f1efa55c5f9efc04889e54883ec4064488b042528000000488944243831c0c5fe7f04244989e1c5fe7f442418c744240408000000c744240c04000000c744242c03000000c5f877e800000000488b54243864482b1425280000000000c9c3e800000000",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffff00000000ffffff00000000",
+      "func_size": 101,
+      "first_block_size": 101,
+      "reloc_count": 1,
+      "masked_ratio": 0.1188,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZDICT_trainFromBuffer_fastCover",
+      "bytes": "f30f1efa55c5f9efc04889e541574156415541544989f4534881ecb8000000448b4d188b45404889bd38ffffff8b5d148b75304585c9c5f96ed0448b6d10644c8b3425280000004c8975c84989d6ba14000000c5fa7f855cffffffc4e36922454401440f44ca8b553c890500000000c7856cffffff00000000899560ffffffc5f9d68564ffffff0000000045000000008d53fa4489ef83e2fd0f95c24939fc400f92c7400000000041000000000f1f0085c00f8f0000000049c7c0d6ffffff90488b45c864482b0425280000000f8500000000488d65d84c89c05b415c415d415e415f5dc30f1f00418d51ff830000000085f6ba01000000bf000000000f45d6",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffff00000000ff00000000ffffffffffffffffffffffffffffffffffffffff00000000ff00000000ffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffff",
+      "func_size": 1210,
+      "first_block_size": 256,
+      "reloc_count": 4,
+      "masked_ratio": 0.125,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZDICT_trainFromBuffer_legacy",
+      "bytes": "f30f1efa554889e5415741564155415441524c8d5510534881ec800100004889bda8feffff4889b520ffffff4889558048898da0feffff44898540ffffff64488b042528000000488945c831c04585c00f84000000004489c74d89d54889cb4889c848897d884c8d34f94531e44c03204883c00849000000004981fcff0100000f8600000000498d4c24204889cf48898d78ffffffe8000000004989c74885c00f8400000000488b8d78ffffff488b75804c89e24889c7e800000000418b4508ba102700008bbd40ffffffc5fd6f0500000000898544ffffff488b8520ffffffc4817e7f0427458b6500c4c17a6f450048c1e80439d04489a5dcfeffff0f42c2",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffff00000000ffffffffffffffffffffffffffffffff00000000ffffffffffffffff00000000ffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "func_size": 9054,
+      "first_block_size": 256,
+      "reloc_count": 3,
+      "masked_ratio": 0.1094,
+      "confidence": "high"
+    },
+    {
+      "name": "zstd.ZDICT_addEntropyTablesFromBuffer",
+      "bytes": "f30f1efa554889e54883ec3064488b042528000000488945f831c048c745ec00000000c745f40000000048c7042400000000c744240800000000e800000000488b55f864482b1425280000000000c9c3e800000000",
+      "mask": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000ffffffffffffffffffffff00000000ffffff00000000",
+      "func_size": 85,
+      "first_block_size": 85,
+      "reloc_count": 1,
+      "masked_ratio": 0.1412,
+      "confidence": "high"
+    }
+  ],
+  "dedup_conflicts": [
+    {
+      "bytes": "f30f1efae900000000",
+      "name1": "zstd.ZSTD_getErrorString",
+      "name2": "zstd.ZSTD_sizeof_CStream"
+    },
+    {
+      "bytes": "f30f1efa554889e553488dbd00ffffff4881ec28010000c5fa6f451064488b042528000000488945e831c0c5fa7f0424c5fa6f451cc5fa7f44240ce8000000008b45284883c42083e8038300000000488dbd00ffffffc745a002000000e800000000488dbd00ffffffc745a001000000488985f8feffffe800000000488b95f8feffff4839c2480f43c2488b55e864482b1425280000000000488b5df8c9c390488dbd00ffffffe8000000000000e800000000",
+      "name1": "zstd.ZSTD_estimateCCtxSize_usingCParams",
+      "name2": "zstd.ZSTD_estimateCStreamSize_usingCParams"
+    },
+    {
+      "bytes": "f30f1efae900000000",
+      "name1": "zstd.ZSTD_getErrorString",
+      "name2": "zstd.ZSTD_compressEnd"
+    },
+    {
+      "bytes": "f30f1efae900000000",
+      "name1": "zstd.ZSTD_getErrorString",
+      "name2": "zstd.ZSTD_compressBegin_usingDict"
+    },
+    {
+      "bytes": "f30f1efae900000000",
+      "name1": "zstd.ZSTD_getErrorString",
+      "name2": "zstd.ZSTD_initStaticCStream"
+    },
+    {
+      "bytes": "f30f1efae900000000",
+      "name1": "zstd.ZSTD_getErrorString",
+      "name2": "zstd.ZSTD_createCStream_advanced"
+    },
+    {
+      "bytes": "f30f1efac5f96f0500000000488b0500000000554889e54883ec204889442410c5fa7f0424e800000000c9c3",
+      "name1": "zstd.ZSTD_createCCtx",
+      "name2": "zstd.ZSTD_createCStream"
+    },
+    {
+      "bytes": "f30f1efae900000000",
+      "name1": "zstd.ZSTD_getErrorString",
+      "name2": "zstd.ZSTD_freeCStream"
+    },
+    {
+      "bytes": "f30f1efa4883c710e900000000",
+      "name1": "zstd.ZSTD_CCtx_getParameter",
+      "name2": "zstd.ZSTD_registerSequenceProducer"
+    },
+    {
+      "bytes": "f30f1efa55bff87601004889e5e8000000004885c00f840000000048c780c075000000000000c5f9efc048c780d87500000000000048c780d87400000000000048c780fc7500000000000048c780487600000000000048c7806876000000000000c780707600000000000048c780e876010000000000c780e07500000100000048c780387600000100000848c7807c7600000000000048c780987500000000000048c780087600000000000048c780107600000000000048c780187600000000000048c780207600000000000048c7802876000000000000c5fa7f80b0750000c5fa7f80e87500005dc3",
+      "name1": "zstd.ZSTD_createDCtx",
+      "name2": "zstd.ZSTD_createDStream"
+    },
+    {
+      "bytes": "f30f1efae900000000",
+      "name1": "zstd.ZSTD_getErrorString",
+      "name2": "zstd.ZSTD_initStaticDStream"
+    },
+    {
+      "bytes": "f30f1efa554889e54883ec20c5fa6f4510c4e1f97ec2c4e3f916c0014885d2400f94c64885c00f94c131c04038ce0f8500000000488b4d20c5f97f45e04885d20f840000000048894df84889cfbef8760100ffd2488b4df8c5f96f45e04885c00f8400000000488988c075000048c780d87500000000000048c780d87400000000000048c780fc7500000000000048c780487600000000000048c7806876000000000000c780707600000000000048c780e876010000000000c780e07500000100000048c780387600000100000848c7807c7600000000000048c780987500000000000048c780087600000000000048c780107600000000000048c780187600",
+      "name1": "zstd.ZSTD_createDCtx_advanced",
+      "name2": "zstd.ZSTD_createDStream_advanced"
+    },
+    {
+      "bytes": "f30f1efae900000000",
+      "name1": "zstd.ZSTD_getErrorString",
+      "name2": "zstd.ZSTD_freeDStream"
+    },
+    {
+      "bytes": "f30f1efab800000200c3",
+      "name1": "zstd.ZSTD_CStreamInSize",
+      "name2": "zstd.ZSTD_DStreamOutSize"
+    },
+    {
+      "bytes": "f30f1efae900000000",
+      "name1": "zstd.ZSTD_getErrorString",
+      "name2": "zstd.ZSTD_sizeof_DStream"
+    },
+    {
+      "bytes": "f30f1efa554889e541514531c96a00e800000000c9c3",
+      "name1": "zstd.ZSTD_compressCCtx",
+      "name2": "zstd.ZSTD_decompress_usingDDict"
+    },
+    {
+      "bytes": "f30f1efa4531c0b901000000e900000000",
+      "name1": "zstd.ZSTD_CCtx_loadDictionary_byReference",
+      "name2": "zstd.ZSTD_DCtx_loadDictionary_byReference"
+    },
+    {
+      "bytes": "f30f1efa4531c031c9e900000000",
+      "name1": "zstd.ZSTD_CCtx_loadDictionary",
+      "name2": "zstd.ZSTD_DCtx_loadDictionary"
+    },
+    {
+      "bytes": "f30f1efab901000000e900000000",
+      "name1": "zstd.ZSTD_CCtx_refPrefix",
+      "name2": "zstd.ZSTD_DCtx_refPrefix"
+    },
+    {
+      "bytes": "f30f1efa31c04883ff880f97c0c3",
+      "name1": "zstd.ZSTD_isError",
+      "name2": "zstd.ZDICT_isError"
+    },
+    {
+      "bytes": "f30f1efa4889f8f7df4883f888b8000000000f46f8e900000000",
+      "name1": "zstd.ZSTD_getErrorName",
+      "name2": "zstd.ZDICT_getErrorName"
+    },
+    {
+      "bytes": "f30f1efa31c0488300000000813f37a400000000c30f1f008b4704c3",
+      "name1": "zstd.ZSTD_getDictID_fromDict",
+      "name2": "zstd.ZDICT_getDictID"
+    }
+  ]
+}
